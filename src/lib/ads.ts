@@ -42,42 +42,6 @@ export type AdManifestState =
   | { status: 'invalid'; reason: string }
   | { status: 'ready'; manifest: AdManifest; skipped: number }
 
-export const CHANNELS: { id: AdChannel; label: string }[] = [
-  { id: 'social', label: 'Social' },
-  { id: 'carousel', label: 'Carousel' },
-  { id: 'linkedin', label: 'LinkedIn' },
-  { id: 'google-display', label: 'Google display' },
-  { id: 'web-banners', label: 'Web banners' },
-  { id: 'other', label: 'Other' },
-]
-
-/** Ticket sizes per channel: shown as placeholders until the manifest lists real files. */
-export const PLANNED_SIZES: Record<Exclude<AdChannel, 'other'>, [number, number][]> = {
-  social: [
-    [1080, 1080],
-    [1080, 1350],
-    [1080, 1920],
-  ],
-  carousel: [[1080, 1080]],
-  linkedin: [
-    [1200, 627],
-    [1080, 1080],
-  ],
-  'google-display': [
-    [1200, 628],
-    [1200, 1200],
-    [1200, 300],
-  ],
-  'web-banners': [
-    [970, 250],
-    [728, 90],
-    [300, 600],
-    [300, 250],
-    [160, 600],
-    [320, 50],
-  ],
-}
-
 const GROUPS: AdGroup[] = ['template', 'sample', 'imagery']
 
 /** Optional at build time: import.meta.glob returns an empty object when the file does not exist yet. */

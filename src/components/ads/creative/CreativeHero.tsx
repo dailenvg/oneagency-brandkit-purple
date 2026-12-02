@@ -9,9 +9,9 @@ import { TrueSizeButton } from './TrueSizeButton'
 
 /** Three featured ads in three ratios, set as a collage: the story tall on the left, the others stepped beside it. */
 const FEATURED: { concept: CreativeConceptId; format: CreativeFormat; place: string }[] = [
-  { concept: 'growth-audit', format: 'story', place: 'sm:row-span-2 md:row-span-1' },
-  { concept: 'paid-social', format: 'square', place: 'md:mt-24' },
-  { concept: 'ai-visibility', format: 'portrait', place: 'md:mt-10' },
+  { concept: 'web-design', format: 'story', place: 'sm:row-span-2 md:row-span-1' },
+  { concept: 'local-seo', format: 'square', place: 'md:mt-24' },
+  { concept: 'testimonial', format: 'portrait', place: 'md:mt-10' },
 ]
 
 /**

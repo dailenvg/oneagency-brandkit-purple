@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-11-24T23:50:16.831Z",
+  "generatedAt": "2026-12-02T18:58:54.461Z",
   "version": "Brand kit v2.0 · Updated 2026-11-20",
   "groups": [
     {
       "id": "logos",
       "label": "Logos",
-      "count": 86,
-      "bytes": 1461002,
+      "count": 103,
+      "bytes": 35933158,
       "zip": {
         "url": "/kit/zips/one-agency_kit_logos.zip",
-        "bytes": 1457299,
-        "files": 86
+        "bytes": 28230817,
+        "files": 105
       }
     },
     {
@@ -20,7 +20,7 @@
       "bytes": 63210,
       "zip": {
         "url": "/kit/zips/one-agency_kit_colour.zip",
-        "bytes": 9303,
+        "bytes": 9370,
         "files": 2
       }
     },
@@ -31,7 +31,7 @@
       "bytes": 2309112,
       "zip": {
         "url": "/kit/zips/one-agency_kit_fonts.zip",
-        "bytes": 1428582,
+        "bytes": 1428649,
         "files": 16
       }
     },
@@ -42,19 +42,19 @@
       "bytes": 50430763,
       "zip": {
         "url": "/kit/zips/one-agency_kit_elements.zip",
-        "bytes": 50048123,
+        "bytes": 50048190,
         "files": 225
       }
     },
     {
       "id": "glass",
       "label": "Glass & texture",
-      "count": 59,
-      "bytes": 32262259,
+      "count": 53,
+      "bytes": 19814521,
       "zip": {
         "url": "/kit/zips/one-agency_kit_glass.zip",
-        "bytes": 32146615,
-        "files": 59
+        "bytes": 19697530,
+        "files": 53
       }
     },
     {
@@ -64,19 +64,19 @@
       "bytes": 7571338,
       "zip": {
         "url": "/kit/zips/one-agency_kit_templates.zip",
-        "bytes": 7603058,
+        "bytes": 7603125,
         "files": 141
       }
     },
     {
       "id": "ads",
       "label": "Creative ads",
-      "count": 80,
-      "bytes": 43524837,
+      "count": 24,
+      "bytes": 13168724,
       "zip": {
         "url": "/kit/zips/one-agency_kit_ads.zip",
-        "bytes": 43542965,
-        "files": 80
+        "bytes": 13175307,
+        "files": 24
       }
     },
     {
@@ -86,7 +86,7 @@
       "bytes": 15811037,
       "zip": {
         "url": "/kit/zips/one-agency_kit_imagery.zip",
-        "bytes": 15829301,
+        "bytes": 15829368,
         "files": 90
       }
     },
@@ -94,11 +94,11 @@
       "id": "motion",
       "label": "Motion",
       "count": 38,
-      "bytes": 7400615,
+      "bytes": 32755535,
       "zip": {
         "url": "/kit/zips/one-agency_kit_motion.zip",
-        "bytes": 8345700,
-        "files": 128
+        "bytes": 36739813,
+        "files": 113
       }
     },
     {
@@ -108,17 +108,204 @@
       "bytes": 17814,
       "zip": {
         "url": "/kit/zips/one-agency_kit_copy.zip",
-        "bytes": 6309,
+        "bytes": 6376,
         "files": 2
       }
     }
   ],
   "full": {
     "url": "/kit/zips/one-agency_kit_full.zip",
-    "bytes": 68671140,
-    "files": 582
+    "bytes": 76457745,
+    "files": 578
   },
   "files": [
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-light_1920x1080.mp4",
+      "name": "one-agency_logo-animation_horizontal-light_1920x1080.mp4",
+      "group": "logos",
+      "format": "MP4",
+      "bytes": 274430,
+      "width": 1920,
+      "height": 1080,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_horizontal-light_1920x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-light_1920x1080.png",
+      "name": "one-agency_logo-animation_horizontal-light_1920x1080.png",
+      "group": "logos",
+      "format": "PNG",
+      "bytes": 618648,
+      "width": 1920,
+      "height": 1080,
+      "duration": null,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_horizontal-light_1920x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.gif",
+      "name": "one-agency_logo-animation_horizontal-navy_1920x1080.gif",
+      "group": "logos",
+      "format": "GIF",
+      "bytes": 401306,
+      "width": 960,
+      "height": 540,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.gif"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.mp4",
+      "name": "one-agency_logo-animation_horizontal-navy_1920x1080.mp4",
+      "group": "logos",
+      "format": "MP4",
+      "bytes": 189572,
+      "width": 1920,
+      "height": 1080,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.png",
+      "name": "one-agency_logo-animation_horizontal-navy_1920x1080.png",
+      "group": "logos",
+      "format": "PNG",
+      "bytes": 272638,
+      "width": 1920,
+      "height": 1080,
+      "duration": null,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_horizontal-navy_1920x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-transparent_1920x1080.mov",
+      "name": "one-agency_logo-animation_horizontal-transparent_1920x1080.mov",
+      "group": "logos",
+      "format": "MOV",
+      "bytes": 13548575,
+      "width": 1920,
+      "height": 1080,
+      "duration": 4,
+      "preview": null
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_horizontal-transparent_1920x1080.webm",
+      "name": "one-agency_logo-animation_horizontal-transparent_1920x1080.webm",
+      "group": "logos",
+      "format": "WEBM",
+      "bytes": 168877,
+      "width": 1920,
+      "height": 1080,
+      "duration": 4,
+      "preview": null
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.gif",
+      "name": "one-agency_logo-animation_stacked-light_1080x1080.gif",
+      "group": "logos",
+      "format": "GIF",
+      "bytes": 2096070,
+      "width": 960,
+      "height": 960,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.gif"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.mp4",
+      "name": "one-agency_logo-animation_stacked-light_1080x1080.mp4",
+      "group": "logos",
+      "format": "MP4",
+      "bytes": 254548,
+      "width": 1080,
+      "height": 1080,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.png",
+      "name": "one-agency_logo-animation_stacked-light_1080x1080.png",
+      "group": "logos",
+      "format": "PNG",
+      "bytes": 448835,
+      "width": 1080,
+      "height": 1080,
+      "duration": null,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-light_1080x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.gif",
+      "name": "one-agency_logo-animation_stacked-navy_1080x1080.gif",
+      "group": "logos",
+      "format": "GIF",
+      "bytes": 942254,
+      "width": 960,
+      "height": 960,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.gif"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.mp4",
+      "name": "one-agency_logo-animation_stacked-navy_1080x1080.mp4",
+      "group": "logos",
+      "format": "MP4",
+      "bytes": 195804,
+      "width": 1080,
+      "height": 1080,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.png",
+      "name": "one-agency_logo-animation_stacked-navy_1080x1080.png",
+      "group": "logos",
+      "format": "PNG",
+      "bytes": 257866,
+      "width": 1080,
+      "height": 1080,
+      "duration": null,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1080.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1920.mp4",
+      "name": "one-agency_logo-animation_stacked-navy_1080x1920.mp4",
+      "group": "logos",
+      "format": "MP4",
+      "bytes": 200059,
+      "width": 1080,
+      "height": 1920,
+      "duration": 4,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1920.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1920.png",
+      "name": "one-agency_logo-animation_stacked-navy_1080x1920.png",
+      "group": "logos",
+      "format": "PNG",
+      "bytes": 263850,
+      "width": 1080,
+      "height": 1920,
+      "duration": null,
+      "preview": "/kit/logos/animation/one-agency_logo-animation_stacked-navy_1080x1920.png"
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-transparent_1080x1080.mov",
+      "name": "one-agency_logo-animation_stacked-transparent_1080x1080.mov",
+      "group": "logos",
+      "format": "MOV",
+      "bytes": 14154719,
+      "width": 1080,
+      "height": 1080,
+      "duration": 4,
+      "preview": null
+    },
+    {
+      "url": "/kit/logos/animation/one-agency_logo-animation_stacked-transparent_1080x1080.webm",
+      "name": "one-agency_logo-animation_stacked-transparent_1080x1080.webm",
+      "group": "logos",
+      "format": "WEBM",
+      "bytes": 184105,
+      "width": 1080,
+      "height": 1080,
+      "duration": 4,
+      "preview": null
+    },
     {
       "url": "/kit/logos/favicon/one-agency_logo_app-icon_192x192.png",
       "name": "one-agency_logo_app-icon_192x192.png",
@@ -4201,103 +4388,37 @@
       "preview": "/kit/illustrations/one-agency_illustration-toggle-check_transparent_1200x1200.webp"
     },
     {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-browser-5-minutes_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-browser-5-minutes_1254x1254.png",
+      "url": "/kit/references/one-agency_reference-ad_growth-audit-glass-disc_1080x1080.png",
+      "name": "one-agency_reference-ad_growth-audit-glass-disc_1080x1080.png",
       "group": "glass",
       "format": "PNG",
-      "bytes": 1746027,
-      "width": 1254,
-      "height": 1254,
+      "bytes": 1180077,
+      "width": 1080,
+      "height": 1080,
       "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-browser-5-minutes_1254x1254.png"
+      "preview": "/kit/references/one-agency_reference-ad_growth-audit-glass-disc_1080x1080.png"
     },
     {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-browser-checklist_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-browser-checklist_1254x1254.png",
+      "url": "/kit/references/one-agency_reference-ad_growth-audit-glass-grid_1080x1080.png",
+      "name": "one-agency_reference-ad_growth-audit-glass-grid_1080x1080.png",
       "group": "glass",
       "format": "PNG",
-      "bytes": 1736601,
-      "width": 1254,
-      "height": 1254,
+      "bytes": 983412,
+      "width": 1080,
+      "height": 1080,
       "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-browser-checklist_1254x1254.png"
+      "preview": "/kit/references/one-agency_reference-ad_growth-audit-glass-grid_1080x1080.png"
     },
     {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-icon-tiles-5-minutes_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-icon-tiles-5-minutes_1254x1254.png",
+      "url": "/kit/references/one-agency_reference-ad_vacation-ownership-glass-resort_1080x1080.png",
+      "name": "one-agency_reference-ad_vacation-ownership-glass-resort_1080x1080.png",
       "group": "glass",
       "format": "PNG",
-      "bytes": 1779874,
-      "width": 1254,
-      "height": 1254,
+      "bytes": 1143724,
+      "width": 1080,
+      "height": 1080,
       "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-icon-tiles-5-minutes_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-icon-tiles_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-icon-tiles_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1762691,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-icon-tiles_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-profile-stack-5-minutes_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-profile-stack-5-minutes_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1794324,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-profile-stack-5-minutes_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_ai-engines-profile-stack_1254x1254.png",
-      "name": "one-agency_reference-ad_ai-engines-profile-stack_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1777400,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_ai-engines-profile-stack_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_leads-to-customers-glass-toggle_1254x1254.png",
-      "name": "one-agency_reference-ad_leads-to-customers-glass-toggle_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1725942,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_leads-to-customers-glass-toggle_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_leads-to-customers-profile-stack_1254x1254.png",
-      "name": "one-agency_reference-ad_leads-to-customers-profile-stack_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1695978,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_leads-to-customers-profile-stack_1254x1254.png"
-    },
-    {
-      "url": "/kit/references/one-agency_reference-ad_visitors-to-leads-particle-stream_1254x1254.png",
-      "name": "one-agency_reference-ad_visitors-to-leads-particle-stream_1254x1254.png",
-      "group": "glass",
-      "format": "PNG",
-      "bytes": 1736114,
-      "width": 1254,
-      "height": 1254,
-      "duration": null,
-      "preview": "/kit/references/one-agency_reference-ad_visitors-to-leads-particle-stream_1254x1254.png"
+      "preview": "/kit/references/one-agency_reference-ad_vacation-ownership-glass-resort_1080x1080.png"
     },
     {
       "url": "/kit/textures/one-agency_texture-grain_512x512.png",
@@ -5939,182 +6060,6 @@
       "preview": "/kit/templates/web-banners/one-agency_template-web-banners_wide-skyscraper_160x600.webp"
     },
     {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1080.png",
-      "name": "one-agency_ad-ai-visibility_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 990987,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1080.webp",
-      "name": "one-agency_ad-ai-visibility_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 63734,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1350.png",
-      "name": "one-agency_ad-ai-visibility_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1210465,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1350.webp",
-      "name": "one-agency_ad-ai-visibility_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 69320,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1920.png",
-      "name": "one-agency_ad-ai-visibility_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1709062,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1920.webp",
-      "name": "one-agency_ad-ai-visibility_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 81298,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1200x627.png",
-      "name": "one-agency_ad-ai-visibility_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 610144,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1200x627.webp",
-      "name": "one-agency_ad-ai-visibility_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 45180,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/ai-visibility/one-agency_ad-ai-visibility_1200x627.webp"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1080.png",
-      "name": "one-agency_ad-growth-audit_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1025978,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1080.webp",
-      "name": "one-agency_ad-growth-audit_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 78046,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1350.png",
-      "name": "one-agency_ad-growth-audit_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1256036,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1350.webp",
-      "name": "one-agency_ad-growth-audit_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 79796,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1920.png",
-      "name": "one-agency_ad-growth-audit_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1990314,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1920.webp",
-      "name": "one-agency_ad-growth-audit_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 96314,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1200x627.png",
-      "name": "one-agency_ad-growth-audit_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 238000,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1200x627.webp",
-      "name": "one-agency_ad-growth-audit_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 51988,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/growth-audit/one-agency_ad-growth-audit_1200x627.webp"
-    },
-    {
       "url": "/kit/ads/creative/local-seo/one-agency_ad-local-seo_1080x1080.png",
       "name": "one-agency_ad-local-seo_1080x1080.png",
       "group": "ads",
@@ -6203,358 +6148,6 @@
       "preview": "/kit/ads/creative/local-seo/one-agency_ad-local-seo_1200x627.webp"
     },
     {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1080.png",
-      "name": "one-agency_ad-paid-search_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 985224,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1080.webp",
-      "name": "one-agency_ad-paid-search_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 64676,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1350.png",
-      "name": "one-agency_ad-paid-search_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1193939,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1350.webp",
-      "name": "one-agency_ad-paid-search_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 71540,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1920.png",
-      "name": "one-agency_ad-paid-search_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1744600,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1920.webp",
-      "name": "one-agency_ad-paid-search_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 86234,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1200x627.png",
-      "name": "one-agency_ad-paid-search_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 640406,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1200x627.webp",
-      "name": "one-agency_ad-paid-search_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 47610,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-search/one-agency_ad-paid-search_1200x627.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1080.png",
-      "name": "one-agency_ad-paid-social_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 954873,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1080.webp",
-      "name": "one-agency_ad-paid-social_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 69074,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1350.png",
-      "name": "one-agency_ad-paid-social_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1168318,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1350.webp",
-      "name": "one-agency_ad-paid-social_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 72196,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1920.png",
-      "name": "one-agency_ad-paid-social_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1840703,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1920.webp",
-      "name": "one-agency_ad-paid-social_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 84782,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1200x627.png",
-      "name": "one-agency_ad-paid-social_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 629469,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1200x627.webp",
-      "name": "one-agency_ad-paid-social_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 47856,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/paid-social/one-agency_ad-paid-social_1200x627.webp"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1080.png",
-      "name": "one-agency_ad-results_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 565189,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1080.webp",
-      "name": "one-agency_ad-results_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 64420,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1350.png",
-      "name": "one-agency_ad-results_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 610400,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1350.webp",
-      "name": "one-agency_ad-results_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 70912,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1920.png",
-      "name": "one-agency_ad-results_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 821129,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1080x1920.webp",
-      "name": "one-agency_ad-results_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 87154,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1200x627.png",
-      "name": "one-agency_ad-results_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 406956,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/results/one-agency_ad-results_1200x627.webp",
-      "name": "one-agency_ad-results_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 49118,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/results/one-agency_ad-results_1200x627.webp"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1080.png",
-      "name": "one-agency_ad-technology_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1104950,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1080.webp",
-      "name": "one-agency_ad-technology_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 78322,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1350.png",
-      "name": "one-agency_ad-technology_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1328798,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1350.webp",
-      "name": "one-agency_ad-technology_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 88308,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1920.png",
-      "name": "one-agency_ad-technology_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 1914643,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1920.webp",
-      "name": "one-agency_ad-technology_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 107960,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1200x627.png",
-      "name": "one-agency_ad-technology_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 667997,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/technology/one-agency_ad-technology_1200x627.webp",
-      "name": "one-agency_ad-technology_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 58586,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/technology/one-agency_ad-technology_1200x627.webp"
-    },
-    {
       "url": "/kit/ads/creative/testimonial/one-agency_ad-testimonial_1080x1080.png",
       "name": "one-agency_ad-testimonial_1080x1080.png",
       "group": "ads",
@@ -6641,94 +6234,6 @@
       "height": 627,
       "duration": null,
       "preview": "/kit/ads/creative/testimonial/one-agency_ad-testimonial_1200x627.webp"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1080.png",
-      "name": "one-agency_ad-vacation-ownership_1080x1080.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 648140,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1080.png"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1080.webp",
-      "name": "one-agency_ad-vacation-ownership_1080x1080.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 59104,
-      "width": 1080,
-      "height": 1080,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1080.webp"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1350.png",
-      "name": "one-agency_ad-vacation-ownership_1080x1350.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 762606,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1350.png"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1350.webp",
-      "name": "one-agency_ad-vacation-ownership_1080x1350.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 68122,
-      "width": 1080,
-      "height": 1350,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1350.webp"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1920.png",
-      "name": "one-agency_ad-vacation-ownership_1080x1920.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 903301,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1920.png"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1920.webp",
-      "name": "one-agency_ad-vacation-ownership_1080x1920.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 83488,
-      "width": 1080,
-      "height": 1920,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1080x1920.webp"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1200x627.png",
-      "name": "one-agency_ad-vacation-ownership_1200x627.png",
-      "group": "ads",
-      "format": "PNG",
-      "bytes": 463630,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1200x627.png"
-    },
-    {
-      "url": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1200x627.webp",
-      "name": "one-agency_ad-vacation-ownership_1200x627.webp",
-      "group": "ads",
-      "format": "WEBP",
-      "bytes": 44718,
-      "width": 1200,
-      "height": 627,
-      "duration": null,
-      "preview": "/kit/ads/creative/vacation-ownership/one-agency_ad-vacation-ownership_1200x627.webp"
     },
     {
       "url": "/kit/ads/creative/web-design/one-agency_ad-web-design_1080x1080.png",
@@ -7813,10 +7318,10 @@
       "name": "one-agency_motion-audit_1080x1080.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 571833,
+      "bytes": 2752108,
       "width": 1080,
       "height": 1080,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_1080x1080.gif"
     },
     {
@@ -7824,10 +7329,10 @@
       "name": "one-agency_motion-audit_1080x1080.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 295417,
+      "bytes": 820043,
       "width": 1080,
       "height": 1080,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_1080x1080.png"
     },
     {
@@ -7835,7 +7340,7 @@
       "name": "one-agency_motion-audit_1080x1080.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 86463,
+      "bytes": 396532,
       "width": 1080,
       "height": 1080,
       "duration": null,
@@ -7846,7 +7351,7 @@
       "name": "one-agency_motion-audit_1080x1080.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105233,
+      "bytes": 575335,
       "width": null,
       "height": null,
       "duration": null,
@@ -7857,10 +7362,10 @@
       "name": "one-agency_motion-audit_1080x1920.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 630619,
+      "bytes": 4984286,
       "width": 1080,
       "height": 1920,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_1080x1920.gif"
     },
     {
@@ -7868,10 +7373,10 @@
       "name": "one-agency_motion-audit_1080x1920.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 299271,
+      "bytes": 1139446,
       "width": 1080,
       "height": 1920,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_1080x1920.png"
     },
     {
@@ -7879,7 +7384,7 @@
       "name": "one-agency_motion-audit_1080x1920.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 94674,
+      "bytes": 799504,
       "width": 1080,
       "height": 1920,
       "duration": null,
@@ -7890,7 +7395,7 @@
       "name": "one-agency_motion-audit_1080x1920.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105243,
+      "bytes": 1340169,
       "width": null,
       "height": null,
       "duration": null,
@@ -7901,10 +7406,10 @@
       "name": "one-agency_motion-audit_300x250.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 91598,
+      "bytes": 649162,
       "width": 300,
       "height": 250,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_300x250.gif"
     },
     {
@@ -7912,10 +7417,10 @@
       "name": "one-agency_motion-audit_300x250.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 51471,
+      "bytes": 147955,
       "width": 300,
       "height": 250,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-audit_300x250.png"
     },
     {
@@ -7923,7 +7428,7 @@
       "name": "one-agency_motion-audit_300x250.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 16482,
+      "bytes": 48695,
       "width": 300,
       "height": 250,
       "duration": null,
@@ -7934,7 +7439,7 @@
       "name": "one-agency_motion-audit_300x250.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105247,
+      "bytes": 157658,
       "width": null,
       "height": null,
       "duration": null,
@@ -7945,10 +7450,10 @@
       "name": "one-agency_motion-award_1080x1080.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 420352,
+      "bytes": 2215079,
       "width": 1080,
       "height": 1080,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_1080x1080.gif"
     },
     {
@@ -7956,10 +7461,10 @@
       "name": "one-agency_motion-award_1080x1080.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 255590,
+      "bytes": 726282,
       "width": 1080,
       "height": 1080,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_1080x1080.png"
     },
     {
@@ -7967,7 +7472,7 @@
       "name": "one-agency_motion-award_1080x1080.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 98365,
+      "bytes": 266348,
       "width": 1080,
       "height": 1080,
       "duration": null,
@@ -7978,7 +7483,7 @@
       "name": "one-agency_motion-award_1080x1080.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105344,
+      "bytes": 189258,
       "width": null,
       "height": null,
       "duration": null,
@@ -7989,10 +7494,10 @@
       "name": "one-agency_motion-award_1080x1920.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 458155,
+      "bytes": 3311837,
       "width": 1080,
       "height": 1920,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_1080x1920.gif"
     },
     {
@@ -8000,10 +7505,10 @@
       "name": "one-agency_motion-award_1080x1920.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 270668,
+      "bytes": 963730,
       "width": 1080,
       "height": 1920,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_1080x1920.png"
     },
     {
@@ -8011,7 +7516,7 @@
       "name": "one-agency_motion-award_1080x1920.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 113931,
+      "bytes": 462883,
       "width": 1080,
       "height": 1920,
       "duration": null,
@@ -8022,7 +7527,7 @@
       "name": "one-agency_motion-award_1080x1920.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105353,
+      "bytes": 292287,
       "width": null,
       "height": null,
       "duration": null,
@@ -8033,10 +7538,10 @@
       "name": "one-agency_motion-award_300x250.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 93070,
+      "bytes": 566397,
       "width": 300,
       "height": 250,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_300x250.gif"
     },
     {
@@ -8044,10 +7549,10 @@
       "name": "one-agency_motion-award_300x250.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 52862,
+      "bytes": 153510,
       "width": 300,
       "height": 250,
-      "duration": 8,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-award_300x250.png"
     },
     {
@@ -8055,7 +7560,7 @@
       "name": "one-agency_motion-award_300x250.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 20091,
+      "bytes": 42179,
       "width": 300,
       "height": 250,
       "duration": null,
@@ -8066,7 +7571,7 @@
       "name": "one-agency_motion-award_300x250.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105355,
+      "bytes": 119706,
       "width": null,
       "height": null,
       "duration": null,
@@ -8077,10 +7582,10 @@
       "name": "one-agency_motion-proof_1080x1080.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 556870,
+      "bytes": 1957219,
       "width": 1080,
       "height": 1080,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_1080x1080.gif"
     },
     {
@@ -8088,10 +7593,10 @@
       "name": "one-agency_motion-proof_1080x1080.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 451982,
+      "bytes": 716262,
       "width": 1080,
       "height": 1080,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_1080x1080.png"
     },
     {
@@ -8099,7 +7604,7 @@
       "name": "one-agency_motion-proof_1080x1080.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 101826,
+      "bytes": 310961,
       "width": 1080,
       "height": 1080,
       "duration": null,
@@ -8110,7 +7615,7 @@
       "name": "one-agency_motion-proof_1080x1080.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105675,
+      "bytes": 490325,
       "width": null,
       "height": null,
       "duration": null,
@@ -8121,10 +7626,10 @@
       "name": "one-agency_motion-proof_1080x1920.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 599569,
+      "bytes": 2959043,
       "width": 1080,
       "height": 1920,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_1080x1920.gif"
     },
     {
@@ -8132,10 +7637,10 @@
       "name": "one-agency_motion-proof_1080x1920.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 466607,
+      "bytes": 924729,
       "width": 1080,
       "height": 1920,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_1080x1920.png"
     },
     {
@@ -8143,7 +7648,7 @@
       "name": "one-agency_motion-proof_1080x1920.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 114026,
+      "bytes": 676980,
       "width": 1080,
       "height": 1920,
       "duration": null,
@@ -8154,7 +7659,7 @@
       "name": "one-agency_motion-proof_1080x1920.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105687,
+      "bytes": 694771,
       "width": null,
       "height": null,
       "duration": null,
@@ -8165,10 +7670,10 @@
       "name": "one-agency_motion-proof_300x250.gif",
       "group": "motion",
       "format": "GIF",
-      "bytes": 107869,
+      "bytes": 528235,
       "width": 300,
       "height": 250,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_300x250.gif"
     },
     {
@@ -8176,10 +7681,10 @@
       "name": "one-agency_motion-proof_300x250.mp4",
       "group": "motion",
       "format": "MP4",
-      "bytes": 86775,
+      "bytes": 143590,
       "width": 300,
       "height": 250,
-      "duration": 9,
+      "duration": 11,
       "preview": "/kit/motion/exports/one-agency_motion-proof_300x250.png"
     },
     {
@@ -8187,7 +7692,7 @@
       "name": "one-agency_motion-proof_300x250.png",
       "group": "motion",
       "format": "PNG",
-      "bytes": 20018,
+      "bytes": 45354,
       "width": 300,
       "height": 250,
       "duration": null,
@@ -8198,7 +7703,7 @@
       "name": "one-agency_motion-proof_300x250.zip",
       "group": "motion",
       "format": "ZIP",
-      "bytes": 105398,
+      "bytes": 142467,
       "width": null,
       "height": null,
       "duration": null,
@@ -8209,7 +7714,7 @@
       "name": "one-motion.js",
       "group": "motion",
       "format": "JS",
-      "bytes": 13266,
+      "bytes": 23270,
       "width": null,
       "height": null,
       "duration": null,
@@ -8220,7 +7725,7 @@
       "name": "one-motion.mjs",
       "group": "motion",
       "format": "MJS",
-      "bytes": 12360,
+      "bytes": 21940,
       "width": null,
       "height": null,
       "duration": null,

@@ -12,7 +12,7 @@ export const VIEW_SUMMARIES: Record<Exclude<ViewId, 'overview'>, string> = {
   imagery: 'Direction for real work and real customers, plus an AI-generated starter library.',
   voice: 'Pillars, traits, rules, banned words and headline patterns.',
   copy: 'Headlines, CTAs, proof points and legal lines, each one tap to copy.',
-  ads: 'Magnific templates and samples in every size, plus the animated ads.',
+  ads: 'Creative ad templates in four sizes, style references and the animated ads.',
   assets: 'Every file with its format and size, a ZIP per group and the full kit.',
 }
 

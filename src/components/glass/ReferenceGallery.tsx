@@ -1,21 +1,21 @@
 import { ArrowsOut } from '@phosphor-icons/react'
 import { motion } from 'motion/react'
 import { useState } from 'react'
-import { GLASS_REFERENCES, REFERENCE_PREVIEW_SIZE, REFERENCE_SIZE, referenceFile, referencePreview, type GlassReference } from '../../data/glass-references'
+import { GLASS_REFERENCES, REFERENCE_PREVIEW_SIZE, referenceFile, referencePreview, type GlassReference } from '../../data/glass-references'
 import { reveal } from '../../lib/motion'
 import { DownloadLink } from '../ui/DownloadLink'
 import { Lightbox } from '../ui/Lightbox'
 import { Reveal } from '../ui/Reveal'
 import { SmartImage } from '../ui/SmartImage'
 
-/** The nine reference ads: preview, what each shows of the style, the PNG download and a full-size view. */
+/** The reference ads: preview, what each shows of the style, the PNG download and a full-size view. */
 export function ReferenceGallery() {
   const [open, setOpen] = useState<GlassReference | null>(null)
   return (
     <>
       <Reveal as="ul" stagger className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
         {GLASS_REFERENCES.map((ref) => {
-          const file = referenceFile(ref.slug)
+          const file = referenceFile(ref)
           return (
             <motion.li key={ref.slug} variants={reveal} className="flex flex-col overflow-hidden rounded-site border border-edge bg-surface">
               <SmartImage
@@ -40,15 +40,15 @@ export function ReferenceGallery() {
                 <h3 className="font-semibold text-text">{ref.title}</h3>
                 <p className="text-step-small text-text-2">{ref.shows}</p>
                 <div className="mt-auto">
-                  <DownloadLink url={file} label={`PNG ${REFERENCE_SIZE}×${REFERENCE_SIZE}`} />
+                  <DownloadLink url={file} label={`PNG ${ref.size}×${ref.size}`} />
                 </div>
               </div>
             </motion.li>
           )
         })}
       </Reveal>
-      <Lightbox open={!!open} onClose={() => setOpen(null)} title={open ? `${open.title} · ${REFERENCE_SIZE}×${REFERENCE_SIZE}` : ''}>
-        {open && <img src={referenceFile(open.slug)} alt={open.alt} width={REFERENCE_SIZE} height={REFERENCE_SIZE} className="mx-auto h-auto max-h-[75svh] w-auto max-w-full rounded-site-sm" />}
+      <Lightbox open={!!open} onClose={() => setOpen(null)} title={open ? `${open.title} · ${open.size}×${open.size}` : ''}>
+        {open && <img src={referenceFile(open)} alt={open.alt} width={open.size} height={open.size} className="mx-auto h-auto max-h-[75svh] w-auto max-w-full rounded-site-sm" />}
       </Lightbox>
     </>
   )
