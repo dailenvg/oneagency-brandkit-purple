@@ -31,8 +31,8 @@ const EXT_LABEL: Record<string, string> = { mp4: 'MP4', gif: 'GIF', png: 'PNG en
 /** The stage ground per cut: navy, the light radial (white to Lavender), or a dark checkerboard for the alpha cut. */
 const GROUND_STYLE: Record<LogoAnimationGround, React.CSSProperties> = {
   navy: { background: 'var(--navy)' },
-  light: { background: 'radial-gradient(70% 70% at 50% 45%, #fff 0%, var(--lavender) 100%)' },
-  transparent: { background: 'repeating-conic-gradient(#14143a 0% 25%, #0b0b2c 0% 50%) 0 0 / 20px 20px' },
+  light: { background: 'radial-gradient(70% 70% at 50% 45%, var(--paper) 0%, var(--lavender) 100%)' },
+  transparent: { background: 'repeating-conic-gradient(color-mix(in srgb, var(--navy) 55%, var(--void)) 0% 25%, var(--void) 0% 50%) 0 0 / 20px 20px' },
 }
 
 const cssVar = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim()
@@ -74,8 +74,8 @@ function Stage({ ground, lockup }: { ground: LogoAnimationGround; lockup: LogoAn
         host.replaceChildren(svg)
         const colours =
           ground === 'light'
-            ? { from: cssVar('--violet'), to: cssVar('--mint'), comet: cssVar('--violet'), glint: '#ffffff' }
-            : { from: cssVar('--mint'), to: cssVar('--violet-light'), comet: cssVar('--mint'), glint: '#ffffff' }
+            ? { from: cssVar('--violet'), to: cssVar('--mint'), comet: cssVar('--violet'), glint: cssVar('--paper') }
+            : { from: cssVar('--mint'), to: cssVar('--violet-light'), comet: cssVar('--mint'), glint: cssVar('--paper') }
         const parts = prepareLogo(svg, colours)
         clock.current = player(
           (t) => {

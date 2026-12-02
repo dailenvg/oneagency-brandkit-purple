@@ -32,21 +32,9 @@ const IMAGERY: Record<string, string> = {
   'small-business-owner': 'A barbecue shop owner taking an order by phone. For small businesses.',
 }
 
-/** Sample ads, by concept. */
-const SAMPLES: Record<string, string> = {
-  'growth-audit': 'Concept A: the Free AI Growth Audit offer, with copy from the live site.',
-  proof: 'Concept B: the proof ad. Figures as published on oneagency.com, November 2026, with the legal line on every size.',
-  award: 'Concept C: the award ad. The award belongs to ConversionIQ.ai, and every size says so.',
-}
-
-const TEMPLATE = 'Placeholder copy. Open it in Magnific to write your own.'
-const CAROUSEL = 'One of five carousel cards; the gradient line runs across all five. Placeholder copy: open it in Magnific to write your own.'
-
 export const glassDescription = (item: GlassItem) => (item.subject ? GLASS[item.subject] : undefined) ?? null
 
 export function adDescription(item: AdItem): string | null {
-  if (item.group === 'sample') return (item.concept ? SAMPLES[item.concept] : undefined) ?? null
-  if (item.group === 'template') return item.channel === 'carousel' ? CAROUSEL : TEMPLATE
   const subject = item.id.replace(/^image-/, '').replace(/-(master|\d+x\d+)$/, '')
   return IMAGERY[subject] ?? null
 }

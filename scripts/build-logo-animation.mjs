@@ -21,7 +21,10 @@ const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = resolve(ROOT, 'public', dirname(LOGO_ANIMATION_SOURCE).slice(1))
 const hex = (name) => TOKENS.find((t) => t.name === name).hex
 
-/** Inline SVG of a kit logo file, with its <title> dropped (the page names it) and ids kept unique per copy. */
+/**
+ * Inline SVG of a kit logo file, with its <title> dropped (the page names it). Ids are not rewritten: only the on-light
+ * files carry one (oa-[lockup]-on-light-g), so the four copies on this page never clash.
+ */
 const logo = (lockup, variant) =>
   readFileSync(resolve(ROOT, `public/kit/logos/${lockup}/one-agency_logo_${lockup}-${variant}.svg`), 'utf8')
     .replace(/<title>.*?<\/title>/, '')

@@ -53,8 +53,9 @@ it appears: the system colours (surfaces, text greys, edges, `--violet-light`, p
 the hub's light theme and the highlight band tokens. Type is Unbounded (display and numerals) and Geist (body); Lato
 and Metal are retired. Radii, the "Frames in orbit" pattern, the photo set (Unsplash, ids in
 `src/data/imagery-photos.ts`) and the UI motion tokens come from concept 01 "Nova" (`one-agency-rebrand-v2`). The
-brand moves follow the film "ONE Agency: The Free Business Audit". The glass style is codified from nine ONE Agency
-reference ads and repainted in Mint and Violet.
+brand moves follow the film "ONE Agency: The Free Business Audit". The glass style was first codified from nine ONE
+Agency ads in the old palette and repainted in Mint and Violet; the reference ads in the Ads view
+(`src/data/glass-references.ts`) are three ads already in the kit palette.
 
 Three files from the old live site remain in `design/source/`. `award-laurel.svg` is still read by `kit:elements`
 for the award laurel; `home.css` and `one-agency-logo.svg` are kept for reference only, and no script reads them.
@@ -154,7 +155,7 @@ between their variants. Missing file: "on the way" state; malformed: error state
 
 ## Glass, texture and the highlight band
 
-The Glass & texture view codifies the nine reference ads, which are in the old palette, and repaints the style in Mint
+The Glass & texture view codifies the style of nine ONE Agency ads in the old palette and repaints it in Mint
 and Violet with no glow, in the glass studio's frosted material (frost under a milky wash, colour running from the top
 edge down to clear, a rim light along the top, a diagonal sheen, a thin slab edge and a contact shadow down and to the
 right): components in `src/kit/glass/` (classes in `src/styles/glass.css`, colours from the `--glass-*` theme

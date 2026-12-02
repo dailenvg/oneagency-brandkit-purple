@@ -212,7 +212,7 @@ const STAIRS_TIP = { x: 930, y: 216 }
 
 /* ------------------------------------------------------------------ markup */
 
-const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
 const ARROW = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="tick" pathLength="1" d="M6.5 12.5l3.6 3.6 7.4-8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--on-accent)"/></svg>'
 const SPARK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg>'
