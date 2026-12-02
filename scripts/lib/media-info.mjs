@@ -85,7 +85,7 @@ export function mediaInfo(path, buf) {
     else if (ext === 'webp') info = webp(buf)
     else if (ext === 'svg') info = svg(buf)
     else if (ext === 'gif') info = { ...gif(buf), duration: probe(path)?.duration ?? null }
-    else if (ext === 'mp4' || ext === 'webm') info = probe(path) ?? fromName(path)
+    else if (ext === 'mp4' || ext === 'webm' || ext === 'mov') info = probe(path) ?? fromName(path)
   } catch {
     info = null
   }

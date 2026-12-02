@@ -6,6 +6,7 @@ import { Section } from './layout/Section'
 import { SubHeading } from './layout/SubHeading'
 import { ClearSpace } from './logo/ClearSpace'
 import { FaviconSet } from './logo/FaviconSet'
+import { LogoAnimation } from './logo/LogoAnimation'
 import { LogoVariantCard } from './logo/LogoVariantCard'
 import { MinimumSizes } from './logo/MinimumSizes'
 import { MisuseGrid } from './logo/MisuseGrid'
@@ -20,7 +21,7 @@ const LOCKUPS: { id: LogoLockup; label: string; use: string }[] = [
   { id: 'mark', label: 'Mark', use: 'The O alone, for app icons, avatars and small spaces.' },
 ]
 
-/** Logo: lockups by variant with every file, then the rules (clear space, minimum size, misuse) and the small icons. */
+/** Logo: lockups by variant with every file, the logo animation, then the rules (clear space, minimum size, misuse) and the small icons. */
 export function LogoSection() {
   const [lockup, setLockup] = useState<LogoLockup>('horizontal')
   const current = LOCKUPS.find((l) => l.id === lockup)!
@@ -49,6 +50,14 @@ export function LogoSection() {
               </motion.ul>
             </motion.div>
           </AnimatePresence>
+        </div>
+
+        <div>
+          <SubHeading title="Logo animation" badge={<Badge>Motion</Badge>}>
+            For ad openers and social. A Mint comet traces ONE, the fill sweeps in behind it, AGENCY rises letter by letter and a glint crosses the
+            mark. Every animated ad opens with it. Use the transparent cuts over dark footage.
+          </SubHeading>
+          <LogoAnimation />
         </div>
 
         <div className="grid gap-12 lg:grid-cols-2">

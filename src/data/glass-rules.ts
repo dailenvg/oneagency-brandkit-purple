@@ -1,4 +1,7 @@
-/** Glass and texture guidelines, codified from the nine reference ads (src/data/glass-references.ts). */
+/**
+ * Glass and texture guidelines. First codified from nine ONE Agency ads in the old palette; the current reference ads, in the
+ * kit palette, are in src/data/glass-references.ts.
+ */
 
 /** Numbered parts of a glass card, as drawn on the anatomy diagram. */
 export const GLASS_ANATOMY = [

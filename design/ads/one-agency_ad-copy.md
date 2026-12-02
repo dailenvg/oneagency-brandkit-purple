@@ -1,6 +1,6 @@
 # ONE Agency ad copy
 
-Brand kit v2.0 · 2026-11-24. The copy for all 12 ads: the three approved sample ads and the ten creative concepts.
+Brand kit v2.0 · 2026-11-24. The copy for all 6 ads: the three approved sample ads and the three creative concepts, which are the templates for new ones.
 
 Every claim, figure and CTA is verbatim from oneagency.com (content pull of 2026-11-17) or a trim of a verbatim line, where words were removed and none added. Where an ad trims a line, the full line follows under **Trimmed from**. The only lines not from the site are eyebrows that name the service, and source or legal notes.
 
@@ -13,17 +13,11 @@ Every claim, figure and CTA is verbatim from oneagency.com (content pull of 2026
 | # | Ad | Set | Sizes |
 |---|----|-----|-------|
 | 01 | [Growth Audit offer](#01-growth-audit-offer) | Sample A | Templates, motion |
-| 02 | [Results (proof)](#02-results-proof) | Sample B + creative | Templates, motion, 4 creative sizes |
+| 02 | [Results (proof)](#02-results-proof) | Sample B | Templates, motion |
 | 03 | [Award](#03-award) | Sample C | Templates, motion |
-| 04 | [AI search visibility](#04-ai-search-visibility) | Creative | 4 creative sizes |
-| 05 | [Growth audit](#05-growth-audit) | Creative | 4 creative sizes |
-| 06 | [Paid search](#06-paid-search) | Creative | 4 creative sizes |
-| 07 | [Paid social](#07-paid-social) | Creative | 4 creative sizes |
-| 08 | [Local SEO](#08-local-seo) | Creative | 4 creative sizes |
-| 09 | [Web design](#09-web-design) | Creative | 4 creative sizes |
-| 10 | [Our technology](#10-our-technology) | Creative | 4 creative sizes |
-| 11 | [Vacation ownership](#11-vacation-ownership) | Creative | 4 creative sizes |
-| 12 | [Testimonial](#12-testimonial) | Creative | 4 creative sizes |
+| 04 | [Local SEO](#04-local-seo) | Creative | 4 creative sizes |
+| 05 | [Web design](#05-web-design) | Creative | 4 creative sizes |
+| 06 | [Testimonial](#06-testimonial) | Creative | 4 creative sizes |
 
 **Creative sizes:** square 1080x1080, portrait 1080x1350, story 1080x1920 (keep the top 220 px and bottom 340 px clear of copy), landscape 1200x627. Files: `public/kit/ads/creative/<id>/one-agency_ad-<id>_<WxH>.png|webp`.
 
@@ -48,21 +42,19 @@ Sample A · id `audit` · Source: live site (oneagency.com)
 
 ### 02 Results (proof)
 
-Sample B · id `proof` · also creative concept `results` · Source: live site stat bar, https://oneagency.com/
-
-The sample and the creative ad share the same copy, so they count as one ad. They differ in the accent word and where the legal line sits (noted below).
+Sample B · id `proof` · Source: live site stat bar, https://oneagency.com/
 
 | Field | Copy |
 |-------|------|
 | Eyebrow | None |
 | Headline | Results delivered. In any industry. |
-| Accent word | Sample: **any** · Creative: **delivered** |
+| Accent word | any |
 | Stats | **10M+** Qualified leads generated |
 | | **$100M+** Media under management |
 | | **7B+** Brand impressions delivered |
 | | **450K+** E-commerce transactions |
 | CTA | Run My Free Audit |
-| Legal line | Figures as published on oneagency.com, November 2026. (Sample: legal line. Creative: small line under the CTA.) |
+| Legal line | Figures as published on oneagency.com, November 2026. |
 
 ### 03 Award
 
@@ -84,69 +76,7 @@ The award belongs to ConversionIQ.ai. Always run it with "Awarded to ConversionI
 
 ## New ads (creative concepts)
 
-### 04 AI search visibility
-
-id `ai-visibility` · Source: https://oneagency.com/ai-search-visibility/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | AI search visibility |
-| Headline | Find out whether AI engines know you exist |
-| Accent word | AI |
-| Stat | **9% → 32%** on ChatGPT |
-| Source line | Boccia, Sept 1–30 vs Jul 21–Aug 18 2026 |
-| CTA | Check your AI visibility |
-
-### 05 Growth audit
-
-id `growth-audit` · Source: https://oneagency.com/growth-audit/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | None |
-| Headline | See exactly what's costing you customers. |
-| Accent word | customers |
-| Checklist | AI search visibility scan |
-| | SEO audit |
-| | Online reviews audit |
-| | Website CRO audit |
-| | Tactical steps to scale up |
-| CTA | Start My 5-Minute Audit |
-| Small line | Free. No obligation. Yours to keep, whatever you do next. |
-
-### 06 Paid search
-
-id `paid-search` · Source: https://oneagency.com/orlando-ppc-agency/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | Paid search |
-| Headline | Leads, not clicks |
-| Accent word | Leads |
-| Checklist | Wasted spend, quantified in dollars per month |
-| | Your cost per lead by campaign and by device |
-| | Which search terms are burning budget |
-| | The three changes worth making first |
-| CTA | Get your complimentary PPC audit |
-
-**Trimmed from** (headline): The Orlando PPC agency that optimizes for leads, not clicks
-
-### 07 Paid social
-
-id `paid-social` · Source: https://oneagency.com/orlando-social-media-advertising/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | None |
-| Headline | Search captures demand. Paid social creates it |
-| Accent word | creates |
-| Stats | **522** cruise-sale leads in 23 days · Cruise Planners |
-| | **6%+** click-through rate on Meta · Millard Plastic Surgery |
-| CTA | Get your complimentary paid social audit |
-
-Each stat keeps its own client name.
-
-### 08 Local SEO
+### 04 Local SEO
 
 id `local-seo` · Source: https://oneagency.com/orlando-seo-company/
 
@@ -162,7 +92,7 @@ id `local-seo` · Source: https://oneagency.com/orlando-seo-company/
 
 **Trimmed from** (headline): The Orlando SEO company for brands that need revenue, not rankings
 
-### 09 Web design
+### 05 Web design
 
 id `web-design` · Source: https://oneagency.com/orlando-web-design/
 
@@ -176,45 +106,7 @@ id `web-design` · Source: https://oneagency.com/orlando-web-design/
 
 **Trimmed from** (headline): An Orlando web design company that builds for conversion, not applause
 
-### 10 Our technology
-
-id `technology` · Source: https://oneagency.com/software-development-integration/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | Our technology |
-| Headline | Most agencies buy you traffic. We built the system that converts it. |
-| Accent word | converts |
-| Stat | **13,618** comments moderated in 30 days by ConversionIQ |
-| Source line | VacationVIP, May 2025 |
-| CTA | Talk to us about a build |
-
-**Trimmed from** (eyebrow and headline, split from one line): Our technology: Most agencies buy you traffic. We built the system that converts it.
-
-**Trimmed from** (stat): 13,618 comments moderated in 30 days by ConversionIQ on one Facebook page, the work of 10 full-time roles (VacationVIP, May 2025)
-
-### 11 Vacation ownership
-
-id `vacation-ownership` · Source: https://oneagency.com/vacation-ownership/
-
-| Field | Copy |
-|-------|------|
-| Eyebrow | None |
-| Headline | Tours, owners, reviews and revenue. |
-| Accent word | revenue |
-| Stats | **Over 80k** Leads delivered |
-| | **22+%** Website to lead conversion |
-| Source line | Marriott Vacation Club Grande Vista, Meta, July 2023 to May 2025 |
-| Award | Best AI Product |
-| | 2026 ARDY Awards |
-| | Awarded to ConversionIQ.ai |
-| CTA | Book a strategy call |
-
-**Trimmed from** (headline): Tours, owners, reviews and revenue. One team, one AI, one number.
-
-**Trimmed from** (award): 2026 ARDY Awards, American Resort Development Association
-
-### 12 Testimonial
+### 06 Testimonial
 
 id `testimonial` · Source: https://oneagency.com/
 

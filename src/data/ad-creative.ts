@@ -1,23 +1,13 @@
 /**
- * Creative ads: ten concepts, each in four sizes, designed in Magnific (frosted glass art, live brand type) and imported
- * by scripts/import-magnific-ads.py; this file is the copy they set. Every claim, figure and CTA
+ * Creative ads: three concepts (Local SEO, Web design, Testimonial), each in four sizes, designed in Magnific (frosted
+ * glass art, live brand type) and imported by scripts/import-magnific-ads.py; this file is the copy they set. Every claim, figure and CTA
  * is verbatim from oneagency.com (content pull of 2026-11-17) or a trim of a verbatim line: words removed, none added,
  * recorded in `trimmedFrom`. The only lines not from the site are labelled additions: eyebrows naming the service, and
- * source or legal notes (e.g. the results ad's "Figures as published on oneagency.com, November 2026."). Client stats
+ * source notes. These three are the templates for new concepts: layout, type and glass art follow them. Client stats
  * keep their client, and their date where the site gives one. The hub shows the imported images.
  */
 
-export type CreativeConceptId =
-  | 'ai-visibility'
-  | 'growth-audit'
-  | 'paid-search'
-  | 'paid-social'
-  | 'local-seo'
-  | 'web-design'
-  | 'technology'
-  | 'results'
-  | 'vacation-ownership'
-  | 'testimonial'
+export type CreativeConceptId = 'local-seo' | 'web-design' | 'testimonial'
 
 export type CreativeField = 'eyebrow' | 'headline' | 'sub' | 'small' | 'award'
 
@@ -59,81 +49,6 @@ export interface CreativeAdConcept {
 
 export const CREATIVE_CONCEPTS: CreativeAdConcept[] = [
   {
-    id: 'ai-visibility',
-    name: 'AI search visibility',
-    sourceUrl: 'https://oneagency.com/ai-search-visibility/',
-    eyebrow: 'AI search visibility',
-    headline: 'Find out whether AI engines know you exist',
-    accent: 3,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: [],
-    stats: [{ value: '9% → 32%', label: 'on ChatGPT' }],
-    source: 'Boccia, Sept 1–30 vs Jul 21–Aug 18 2026',
-    award: [],
-    cta: 'Check your AI visibility',
-    small: null,
-    trimmedFrom: {},
-  },
-  {
-    id: 'growth-audit',
-    name: 'Growth audit',
-    sourceUrl: 'https://oneagency.com/growth-audit/',
-    eyebrow: null,
-    headline: "See exactly what's costing you customers.",
-    accent: 5,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: ['AI search visibility scan', 'SEO audit', 'Online reviews audit', 'Website CRO audit', 'Tactical steps to scale up'],
-    stats: [],
-    source: null,
-    award: [],
-    cta: 'Start My 5-Minute Audit',
-    small: 'Free. No obligation. Yours to keep, whatever you do next.',
-    trimmedFrom: {},
-  },
-  {
-    id: 'paid-search',
-    name: 'Paid search',
-    sourceUrl: 'https://oneagency.com/orlando-ppc-agency/',
-    eyebrow: 'Paid search',
-    headline: 'Leads, not clicks',
-    accent: 0,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: ['Wasted spend, quantified in dollars per month', 'Your cost per lead by campaign and by device', 'Which search terms are burning budget', 'The three changes worth making first'],
-    stats: [],
-    source: null,
-    award: [],
-    cta: 'Get your complimentary PPC audit',
-    small: null,
-    trimmedFrom: { headline: 'The Orlando PPC agency that optimizes for leads, not clicks' },
-  },
-  {
-    id: 'paid-social',
-    name: 'Paid social',
-    sourceUrl: 'https://oneagency.com/orlando-social-media-advertising/',
-    eyebrow: null,
-    headline: 'Search captures demand. Paid social creates it',
-    accent: 5,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: [],
-    stats: [
-      { value: '522', label: 'cruise-sale leads in 23 days', source: 'Cruise Planners' },
-      { value: '6%+', label: 'click-through rate on Meta', source: 'Millard Plastic Surgery' },
-    ],
-    source: null,
-    award: [],
-    cta: 'Get your complimentary paid social audit',
-    small: null,
-    trimmedFrom: {},
-  },
-  {
     id: 'local-seo',
     name: 'Local SEO',
     sourceUrl: 'https://oneagency.com/orlando-seo-company/',
@@ -171,80 +86,6 @@ export const CREATIVE_CONCEPTS: CreativeAdConcept[] = [
     cta: 'Get your complimentary site audit',
     small: null,
     trimmedFrom: { headline: 'An Orlando web design company that builds for conversion, not applause' },
-  },
-  {
-    id: 'technology',
-    name: 'Our technology',
-    sourceUrl: 'https://oneagency.com/software-development-integration/',
-    eyebrow: 'Our technology',
-    headline: 'Most agencies buy you traffic. We built the system that converts it.',
-    accent: 10,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: [],
-    stats: [
-      {
-        value: '13,618',
-        label: 'comments moderated in 30 days by ConversionIQ',
-        trimmedFrom: '13,618 comments moderated in 30 days by ConversionIQ on one Facebook page, the work of 10 full-time roles (VacationVIP, May 2025)',
-      },
-    ],
-    source: 'VacationVIP, May 2025',
-    award: [],
-    cta: 'Talk to us about a build',
-    small: null,
-    trimmedFrom: {
-      eyebrow: 'Our technology: Most agencies buy you traffic. We built the system that converts it.',
-      headline: 'Our technology: Most agencies buy you traffic. We built the system that converts it.',
-    },
-  },
-  {
-    id: 'results',
-    name: 'Results',
-    sourceUrl: 'https://oneagency.com/',
-    eyebrow: null,
-    headline: 'Results delivered. In any industry.',
-    accent: 1,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: [],
-    stats: [
-      { value: '10M+', label: 'Qualified leads generated' },
-      { value: '$100M+', label: 'Media under management' },
-      { value: '7B+', label: 'Brand impressions delivered' },
-      { value: '450K+', label: 'E-commerce transactions' },
-    ],
-    source: null,
-    award: [],
-    cta: 'Run My Free Audit',
-    small: 'Figures as published on oneagency.com, November 2026.',
-    trimmedFrom: {},
-  },
-  {
-    id: 'vacation-ownership',
-    name: 'Vacation ownership',
-    sourceUrl: 'https://oneagency.com/vacation-ownership/',
-    eyebrow: null,
-    headline: 'Tours, owners, reviews and revenue.',
-    accent: 4,
-    quote: false,
-    attribution: null,
-    sub: null,
-    list: [],
-    stats: [
-      { value: 'Over 80k', label: 'Leads delivered' },
-      { value: '22+%', label: 'Website to lead conversion' },
-    ],
-    source: 'Marriott Vacation Club Grande Vista, Meta, July 2023 to May 2025',
-    award: ['Best AI Product', '2026 ARDY Awards', 'Awarded to ConversionIQ.ai'],
-    cta: 'Book a strategy call',
-    small: null,
-    trimmedFrom: {
-      headline: 'Tours, owners, reviews and revenue. One team, one AI, one number.',
-      award: '2026 ARDY Awards, American Resort Development Association',
-    },
   },
   {
     id: 'testimonial',

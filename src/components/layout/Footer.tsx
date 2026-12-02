@@ -54,8 +54,8 @@ function SourceNotes() {
       </div>
       <p className="sm:col-span-3">
         Logo masters: the rebrand moodboard (design/source/rebrand/). Radii, UI motion timing, the Frames in orbit pattern and the photo set (from Unsplash) come
-        from concept 01 &ldquo;Nova&rdquo;. The brand moves follow the film &ldquo;ONE Agency: The Free Business Audit&rdquo;. The glass and texture style comes from
-        nine ONE Agency reference ads; the kit repaints that style in the new palette. Möbius loop: ConversionIQ key visual, recoloured to Mint. © {KIT.updated.slice(0, 4)} ONE Agency, LLC.
+        from concept 01 &ldquo;Nova&rdquo;. The brand moves follow the film &ldquo;ONE Agency: The Free Business Audit&rdquo;. The glass and texture style was first codified from
+        nine ONE Agency ads in the old palette and repainted in the new one; the current reference ads are three ads in the kit palette. Möbius loop: ConversionIQ key visual, recoloured to Mint. © {KIT.updated.slice(0, 4)} ONE Agency, LLC.
       </p>
     </div>
   )

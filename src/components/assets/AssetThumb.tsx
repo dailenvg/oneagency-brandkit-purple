@@ -11,7 +11,7 @@ const FONT_CLASS = { geist: 'font-sans', unbounded: 'font-display' } as const
  */
 const LIGHT = /_logo_[a-z-]*?(?<!-on)-(?:on-light|navy|sky|mint)[._]|-(?:on-light|clear-light|on-paper)[._]|_on-light_/
 
-const ICONS: Record<string, typeof File> = { ZIP: FileZip, MD: FileText, TXT: FileText, JSON: FileCode, CSS: FileCode, JS: FileCode, MJS: FileCode, HTML: FileCode, MP4: FilmSlate, WEBM: FilmSlate }
+const ICONS: Record<string, typeof File> = { ZIP: FileZip, MD: FileText, TXT: FileText, JSON: FileCode, CSS: FileCode, JS: FileCode, MJS: FileCode, HTML: FileCode, MP4: FilmSlate, MOV: FilmSlate, WEBM: FilmSlate }
 
 /** Previews wider than this (width / height) get a landscape frame, so horizontal logos and banners stay legible. */
 const WIDE = 1.6

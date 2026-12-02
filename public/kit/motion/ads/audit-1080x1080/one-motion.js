@@ -309,6 +309,289 @@ var OneMotion = (function(exports) {
 		if (parts.from) parts.from.style.clipPath = x <= 0 ? "none" : `inset(0 0 0 ${fixed(X, 1)}px)`;
 		parts.to.style.clipPath = x >= 1 ? "none" : `inset(0 ${fixed(Math.max(0, parts.width - X), 1)}px 0 0)`;
 	}
+	/** Enter: an illustration or block arrives from an offset, scale and blur and settles still. Opacity lands in the first 40%. */
+	function enter(el, t, t0, o = {}) {
+		const p = seg(t, t0, t0 + (o.duration ?? duration.move));
+		const e = o.overshoot ? backOut(o.overshoot)(p) : easeOutCubic(p);
+		const k = 1 - e;
+		el.style.opacity = fixed(clamp01(p / .4));
+		el.style.transform = p >= 1 ? "none" : `translate(${fixed((o.x ?? 0) * k, 2)}px, ${fixed((o.y ?? 0) * k, 2)}px) rotate(${fixed((o.rotate ?? 0) * k, 2)}deg) scale(${fixed(lerp(o.scale ?? 1, 1, e), 4)})`;
+		if (o.blur) el.style.filter = p >= 1 ? "none" : `blur(${fixed(o.blur * (1 - easeOutCubic(p)), 1)}px)`;
+	}
+	/**
+	* Dock: an element that opened somewhere else (the logo, centred and large, during the reveal) travels to its place
+	* in the layout. `from` is the offset and scale it starts at; set transform-origin: 0 0.
+	*/
+	function dock(el, t, t0, from, d = .7) {
+		const k = 1 - easeInOutCubic(seg(t, t0, t0 + d));
+		el.style.transform = k <= 0 ? "none" : `translate(${fixed(from.x * k, 2)}px, ${fixed(from.y * k, 2)}px) scale(${fixed(lerp(1, from.scale, k), 4)})`;
+	}
+	/** Splits a stat like "$100M+" or "13,618" into prefix, number and suffix; null when there is no number. */
+	function parseStat(value) {
+		const m = value.match(/^(\D*)([\d,]*\.?\d+)(.*)$/);
+		if (!m) return null;
+		const digits = m[2].replace(/,/g, "");
+		return {
+			prefix: m[1],
+			value: Number(digits),
+			decimals: digits.includes(".") ? digits.split(".")[1].length : 0,
+			commas: m[2].includes(","),
+			suffix: m[3]
+		};
+	}
+	/** Count up: a stat's number runs from 0 to its value (ease-out cubic), then holds. The text is the final value. */
+	function countUp(el, t, t0, d = 1.2) {
+		const final = el.dataset.value ?? (el.dataset.value = el.textContent ?? "");
+		const stat = parseStat(final);
+		if (!stat) return;
+		const p = seg(t, t0, t0 + d);
+		if (p >= 1) {
+			el.textContent = final;
+			return;
+		}
+		const n = stat.value * easeOutCubic(p);
+		const text = stat.commas ? Math.round(n).toLocaleString("en-US") : n.toFixed(stat.decimals);
+		el.textContent = `${stat.prefix}${text}${stat.suffix}`;
+	}
+	var SVG_NS = "http://www.w3.org/2000/svg";
+	var logoIds = 0;
+	/** Seconds the logo reveal takes at speed 1, before any hold. */
+	var LOGO_REVEAL = 2.5;
+	var svgEl = (tag, attrs = {}) => {
+		const el = document.createElementNS(SVG_NS, tag);
+		for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, String(v));
+		return el;
+	};
+	/**
+	* Prepares an inline kit logo SVG (horizontal, stacked or mark: first path ONE, second path AGENCY) for logoReveal:
+	* adds outline copies of ONE, the comet, the fill sweep mask and the glint, and splits AGENCY into letters. The
+	* artwork itself is untouched: the filled paths are the master's, revealed by mask and moved as whole letters.
+	*/
+	function prepareLogo(svg, colours) {
+		const id = `oa-reveal-${++logoIds}`;
+		const [glyph, word] = Array.from(svg.querySelectorAll("path"));
+		const transform = glyph.getAttribute("transform") ?? "";
+		const box = glyph.getBBox();
+		const W = box.width;
+		const defs = svg.querySelector("defs") ?? svg.insertBefore(svgEl("defs"), svg.firstChild);
+		const stroke = svgEl("linearGradient", {
+			id: `${id}-stroke`,
+			x1: 0,
+			y1: 0,
+			x2: 1,
+			y2: .4
+		});
+		stroke.append(svgEl("stop", { "stop-color": colours.from }), svgEl("stop", {
+			offset: 1,
+			"stop-color": colours.to
+		}));
+		const sweepGrad = svgEl("linearGradient", {
+			id: `${id}-sweep`,
+			x1: 0,
+			y1: 0,
+			x2: 1,
+			y2: 0
+		});
+		sweepGrad.append(svgEl("stop", {
+			offset: 0,
+			"stop-color": "#fff"
+		}), svgEl("stop", {
+			offset: .485,
+			"stop-color": "#fff"
+		}), svgEl("stop", {
+			offset: .515,
+			"stop-color": "#000"
+		}));
+		const mask = svgEl("mask", {
+			id: `${id}-mask`,
+			maskUnits: "userSpaceOnUse",
+			x: box.x - W,
+			y: box.y - W,
+			width: W * 3,
+			height: box.height + W * 2
+		});
+		const sweep = svgEl("rect", {
+			x: box.x,
+			y: box.y - W,
+			width: W * 4,
+			height: box.height + W * 2,
+			fill: `url(#${id}-sweep)`
+		});
+		mask.append(sweep);
+		const glintGrad = svgEl("linearGradient", {
+			id: `${id}-glint`,
+			x1: 0,
+			y1: 0,
+			x2: 1,
+			y2: 0
+		});
+		glintGrad.append(svgEl("stop", {
+			offset: 0,
+			"stop-color": colours.glint,
+			"stop-opacity": 0
+		}), svgEl("stop", {
+			offset: .5,
+			"stop-color": colours.glint,
+			"stop-opacity": .85
+		}), svgEl("stop", {
+			offset: 1,
+			"stop-color": colours.glint,
+			"stop-opacity": 0
+		}));
+		const clip = svgEl("clipPath", { id: `${id}-clip` });
+		clip.append(svgEl("path", {
+			d: glyph.getAttribute("d") ?? "",
+			transform
+		}));
+		const cometGrad = svgEl("radialGradient", { id: `${id}-comet` });
+		cometGrad.append(svgEl("stop", {
+			offset: 0,
+			"stop-color": "#fff"
+		}), svgEl("stop", {
+			offset: .25,
+			"stop-color": colours.comet
+		}), svgEl("stop", {
+			offset: 1,
+			"stop-color": colours.comet,
+			"stop-opacity": 0
+		}));
+		defs.append(stroke, sweepGrad, mask, glintGrad, clip, cometGrad);
+		const fillGroup = svgEl("g", { mask: `url(#${id}-mask)` });
+		glyph.replaceWith(fillGroup);
+		fillGroup.append(glyph);
+		const lines = svgEl("g", {
+			transform,
+			fill: "none",
+			stroke: `url(#${id}-stroke)`,
+			"stroke-width": fixed(W * .012, 2),
+			"stroke-linejoin": "round",
+			"stroke-linecap": "round"
+		});
+		const outlines = (glyph.getAttribute("d") ?? "").split(/(?=M)/).map((d) => {
+			const path = svgEl("path", { d });
+			lines.append(path);
+			return path;
+		});
+		fillGroup.after(lines);
+		const first = outlines[0];
+		const total = first.getTotalLength();
+		const track = Array.from({ length: 241 }, (_, i) => {
+			const pt = first.getPointAtLength(total * i / 240);
+			return {
+				x: pt.x,
+				y: pt.y
+			};
+		});
+		for (const path of outlines) path.setAttribute("pathLength", "1");
+		const comet = svgEl("g", { opacity: 0 });
+		comet.append(svgEl("circle", {
+			r: fixed(W * .05, 2),
+			fill: `url(#${id}-comet)`
+		}));
+		const cometWrap = svgEl("g", { transform });
+		cometWrap.append(comet);
+		lines.after(cometWrap);
+		const glintGroup = svgEl("g", { "clip-path": `url(#${id}-clip)` });
+		const glint = svgEl("rect", {
+			x: box.x,
+			y: box.y - box.height,
+			width: W * .14,
+			height: box.height * 3,
+			fill: `url(#${id}-glint)`,
+			opacity: 0
+		});
+		glint.style.transformBox = "fill-box";
+		glint.style.transformOrigin = "center";
+		glintGroup.append(glint);
+		cometWrap.after(glintGroup);
+		const letters = [];
+		let letterLift = box.height * .3;
+		if (word) {
+			const wordTransform = word.getAttribute("transform") ?? "";
+			const fill = word.getAttribute("fill") ?? "currentColor";
+			const parts = (word.getAttribute("d") ?? "").split(/(?=M)/).map((d) => {
+				const probe = svgEl("path", { d });
+				svg.append(probe);
+				const b = probe.getBBox();
+				probe.remove();
+				return {
+					d,
+					x0: b.x,
+					x1: b.x + b.width,
+					h: b.height
+				};
+			});
+			const groups = [];
+			for (const part of [...parts].sort((a, b) => b.x1 - b.x0 - (a.x1 - a.x0))) {
+				const host = groups.find((g) => part.x0 >= g.x0 - 1 && part.x1 <= g.x1 + 1);
+				if (host) host.d.push(part.d);
+				else groups.push({
+					d: [part.d],
+					x0: part.x0,
+					x1: part.x1
+				});
+			}
+			groups.sort((a, b) => a.x0 - b.x0);
+			letterLift = Math.max(...parts.map((p) => p.h)) * .7;
+			const holder = svgEl("g", {
+				transform: wordTransform,
+				fill
+			});
+			for (const g of groups) {
+				const letter = svgEl("g");
+				letter.append(svgEl("path", { d: g.d.join("") }));
+				holder.append(letter);
+				letters.push(letter);
+			}
+			word.replaceWith(holder);
+		}
+		return {
+			svg,
+			outlines,
+			track,
+			comet,
+			sweep,
+			glint,
+			letters,
+			glyphWidth: W,
+			letterLift
+		};
+	}
+	/**
+	* Logo reveal, 2.5 s at speed 1: a comet pops at the start of the O and traces ONE in a gradient stroke (0.15 to
+	* 1.25 s), the fill sweeps in behind it left to right (0.95 to 1.6 s) as the outline fades, AGENCY rises letter by
+	* letter (from 1.25 s, 70 ms apart) and a glint crosses the mark (1.8 to 2.5 s). Then it holds. `speed` above 1
+	* shortens it for ad entrances.
+	*/
+	function logoReveal(parts, t, t0, speed = 1) {
+		const at = (s) => t0 + s / speed;
+		const W = parts.glyphWidth;
+		const draw = easeInOutCubic(seg(t, at(.15), at(1.25)));
+		const fade = seg(t, at(1.35), at(1.75));
+		parts.outlines.forEach((path, i) => {
+			const e = i === 0 ? draw : easeInOutCubic(seg(t, at(.45), at(1.2)));
+			path.style.strokeDasharray = "1";
+			path.style.strokeDashoffset = fixed(1 - e, 4);
+			path.style.opacity = e > 0 ? fixed(1 - easeInQuad(fade)) : "0";
+		});
+		const pt = parts.track[Math.round(draw * (parts.track.length - 1))];
+		const popIn = backOut(overshoot.dot)(seg(t, at(0), at(.3)));
+		const out = seg(t, at(1.1), at(1.45));
+		parts.comet.setAttribute("transform", `translate(${fixed(pt.x, 1)} ${fixed(pt.y, 1)}) scale(${fixed(Math.max(0, popIn) * (1 - .6 * out), 3)})`);
+		parts.comet.setAttribute("opacity", fixed(t < at(0) ? 0 : 1 - out));
+		const fill = easeInOutCubic(seg(t, at(.95), at(1.6)));
+		parts.sweep.style.transform = `translateX(${fixed(lerp(-W * 2.15, -W * .85, fill), 1)}px)`;
+		parts.letters.forEach((letter, i) => {
+			const e = easeOutCubic(seg(t, at(1.25 + i * .07), at(1.25 + i * .07 + duration.move)));
+			letter.style.opacity = fixed(e);
+			letter.style.transform = e >= 1 ? "none" : `translateY(${fixed(parts.letterLift * (1 - e), 1)}px)`;
+		});
+		const g = easeInOutCubic(seg(t, at(1.8), at(2.5)));
+		parts.glint.style.transform = `translateX(${fixed(lerp(-W * .25, W * 1.15, g), 1)}px) skewX(-18deg)`;
+		parts.glint.setAttribute("opacity", g > 0 && g < 1 ? "1" : "0");
+		const settle = easeOutCubic(seg(t, at(0), at(LOGO_REVEAL)));
+		parts.svg.style.transform = settle >= 1 ? "none" : `scale(${fixed(lerp(.94, 1, settle), 4)})`;
+	}
 	/**
 	* Drives a `render(t)` function in real time. Plays once and holds the last frame, per the brand's motion rule.
 	* Under prefers-reduced-motion it renders the final frame straight away: the end state, no movement.
@@ -350,23 +633,30 @@ var OneMotion = (function(exports) {
 			}
 		};
 	}
+	exports.LOGO_REVEAL = LOGO_REVEAL;
 	exports.backOut = backOut;
 	exports.bar = bar;
 	exports.clamp01 = clamp01;
+	exports.countUp = countUp;
 	exports.distance = distance;
+	exports.dock = dock;
 	exports.draw = draw;
 	exports.duration = duration;
 	exports.easeInOutCubic = easeInOutCubic;
 	exports.easeInQuad = easeInQuad;
 	exports.easeOutCubic = easeOutCubic;
+	exports.enter = enter;
 	exports.hop = hop;
 	exports.lerp = lerp;
 	exports.lineDraw = lineDraw;
 	exports.logoIn = logoIn;
+	exports.logoReveal = logoReveal;
 	exports.out = out;
 	exports.overshoot = overshoot;
+	exports.parseStat = parseStat;
 	exports.player = player;
 	exports.pop = pop;
+	exports.prepareLogo = prepareLogo;
 	exports.rise = rise;
 	exports.seg = seg;
 	exports.splitLetters = splitLetters;

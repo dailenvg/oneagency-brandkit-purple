@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * Copies the nine reference ads (the source of the glass and texture style) into the kit, renamed to the kit's file
- * pattern, and writes a WebP preview of each for the site:
- *   public/kit/references/one-agency_reference-ad_[slug]_1254x1254.png   (byte-for-byte copy with its C2PA content
+ * Copies the reference ads (the visual style references for new ads) into the kit, renamed to the kit's file pattern,
+ * and writes a WebP preview of each for the site:
+ *   public/kit/references/one-agency_reference-ad_[slug]_[size]x[size].png (byte-for-byte copy with its C2PA content
  *                                                                         credentials, in the "glass" ZIP)
  *   public/previews/references/one-agency_reference-ad_[slug]_640x640.webp (display only, not a download)
  *
@@ -61,7 +61,7 @@ async function toWebp(png) {
 
 for (const ref of GLASS_REFERENCES) {
   const from = resolve(SOURCE, ref.source)
-  const kitPath = resolve(PUBLIC, referenceFile(ref.slug).slice(1))
+  const kitPath = resolve(PUBLIC, referenceFile(ref).slice(1))
   copyFileSync(from, kitPath)
   const webp = await toWebp(readFileSync(from))
   writeFileSync(resolve(PUBLIC, referencePreview(ref.slug).slice(1)), webp)

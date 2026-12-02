@@ -75,7 +75,8 @@ const browser = await chromium.launch()
 const page = await (await browser.newContext({ deviceScaleFactor: 1 })).newPage()
 
 async function main() {
-  rmSync(OUT, { recursive: true, force: true })
+  // Clear what this script writes; animation/ belongs to scripts/build-logo-animation.mjs and its export.
+  for (const dir of ['horizontal', 'stacked', 'wordmark', 'mark', 'tile', 'favicon', 'social']) rmSync(`${OUT}/${dir}`, { recursive: true, force: true })
   const logos = []
   for (const [lockup, spec] of Object.entries(LOCKUPS)) {
     const master = parseMaster(spec.master)

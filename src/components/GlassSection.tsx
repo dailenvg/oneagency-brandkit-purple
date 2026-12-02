@@ -99,7 +99,7 @@ export function GlassSection() {
         </div>
 
         <SourceNote>
-          Codified from nine ONE Agency reference ads (November 2026); the kit repaints that style in the new palette. The rim light and dots use Mint (--mint, #00FAB3) on navy and
+          First codified from nine ONE Agency ads in the old palette (November 2026) and repainted in the new one; the reference ads in the Ads view are three ads already in the kit palette. The rim light and dots use Mint (--mint, #00FAB3) on navy and
           Ultra Violet on light. No glow, halo or backlight. The violet ground runs from the derived --violet-800 into --void; both are labelled derived.
         </SourceNote>
       </div>

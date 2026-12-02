@@ -18,8 +18,11 @@ export const MOTION_AD_SIZES: MotionAdSize[] = [
   { width: 300, height: 250, scale: 'banner' },
 ]
 
-/** Seconds, including the final 4 s hold. Whole frames at 30 fps. */
-export const MOTION_AD_DURATION: Record<MotionAdConcept, number> = { audit: 8, proof: 9, award: 8 }
+/**
+ * Seconds: a 2.5 s logo opening, the story (its last move lands by 6.8 s), then at least the kit's 4 s dead-still hold
+ * on the CTA (duration.hold). Whole frames at 30 fps.
+ */
+export const MOTION_AD_DURATION: Record<MotionAdConcept, number> = { audit: 11, proof: 11, award: 11 }
 
 export const MOTION_AD_CONCEPTS: MotionAdConcept[] = ['audit', 'proof', 'award']
 

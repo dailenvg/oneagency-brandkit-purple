@@ -17,7 +17,8 @@
  * ads) but not in the full kit.
  *
  * The HTML5 ad source folders (motion/ads/) go into the ZIPs but are not listed one by one: each ad is listed as its
- * package, motion/exports/one-agency_motion-[concept]_[WxH].zip.
+ * package, motion/exports/one-agency_motion-[concept]_[WxH].zip. The logo animation's HTML source
+ * (logos/animation/source/) is zipped the same way and the site links to it; its renders are listed.
  *
  * Usage: node scripts/build-zips.mjs   (npm run kit:zips)
  */
@@ -35,8 +36,8 @@ const ZIPS = resolve(PUBLIC, 'kit/zips')
 const MANIFEST = resolve(ROOT, 'src/data/assets.generated.json')
 
 const IMAGE = /\.(png|jpe?g|webp|gif|svg)$/i
-const VIDEO = /\.(mp4|webm)$/i
-const UNLISTED = /^kit\/motion\/ads\//
+const VIDEO = /\.(mp4|webm|mov)$/i
+const UNLISTED = /^kit\/(motion\/ads|logos\/animation\/source)\//
 
 const README = `ONE Agency brand kit
 ${VERSION_NOTE}
@@ -46,16 +47,17 @@ File names follow one-agency_[asset]_[variant]_[size].[ext].
 
 Folders
   logos/      horizontal (primary), stacked, wordmark and mark lockups (on light, on navy, navy, white), app tiles,
-              favicons, social images
+              favicons, social images; animation/: the logo animation (MP4, GIF, PNG end frames, transparent MOV
+              ProRes 4444 and WebM for editors, and its HTML source)
   colour/     the brand colour tokens as CSS and JSON
   fonts/      Unbounded (display) and Geist (body), TTF and WOFF2, with their licences
   elements/   signature devices, patterns and illustrations (on dark and on light), the Möbius loop stills
               (elements/mobius/, not in the full kit), laurel, CTA buttons, proof bar, award badge, icons
   illustrations/, textures/  glass illustrations (AI-generated in Magnific) and textures (made in code)
-  references/ the nine reference ads the glass and texture style comes from
+  references/ the reference ads: visual style references for new ads, in the kit palette
   vendor/ciq/ ConversionIQ's README for the Möbius loop, the source of its credit, and RECOLOUR.md (the Mint recolour)
   templates/  ad templates and sample ads (editable versions live in Magnific)
-  ads/        the creative ads: ten concepts in four sizes, PNG and WebP, designed in Magnific (not in the full kit)
+  ads/        the creative ads: three concepts in four sizes, PNG and WebP, designed in Magnific (not in the full kit)
   imagery/    photos/: the photo set, one per palette mood (credits below); the starter image
               library, AI-generated in Magnific (no real people or clients); stand-ins until real client work exists
   motion/     one-motion.js (the motion runtime), HTML5 ad sources, and exports (MP4, GIF, end frames, HTML5 ZIPs)
@@ -124,7 +126,9 @@ const MOBIUS_STILL = /^kit\/elements\/mobius\//
 const CREATIVE_ADS = /^kit\/ads\//
 /** The 1080 px motion GIFs: in the motion ZIP, not in the full kit (size; their MP4s carry the same ads). */
 const MOTION_GIF_1080 = /^kit\/motion\/exports\/[^/]+_1080x\d+\.gif$/
-const leftOutOfFull = (rel, all) => isWebpTwin(rel, all) || MOBIUS_STILL.test(rel) || CREATIVE_ADS.test(rel) || MOTION_GIF_1080.test(rel)
+/** The logo animation's ProRes 4444 cuts: in the logos ZIP, not in the full kit (size; the WebMs carry the same alpha cuts). */
+const LOGO_PRORES = /^kit\/logos\/animation\/[^/]+\.mov$/
+const leftOutOfFull = (rel, all) => isWebpTwin(rel, all) || MOBIUS_STILL.test(rel) || CREATIVE_ADS.test(rel) || MOTION_GIF_1080.test(rel) || LOGO_PRORES.test(rel)
 
 const FULL_NOTE = `
 Full kit only
@@ -133,6 +137,8 @@ Full kit only
   The Möbius loop stills (elements/mobius/) are in one-agency_kit_elements.zip and on the site, not here.
   The creative ads (ads/creative/) are in one-agency_kit_ads.zip and on the site, not here.
   The six 1080 px motion GIFs are in one-agency_kit_motion.zip and on the site; the MP4s here carry the same ads.
+  The logo animation's transparent ProRes 4444 MOVs are in one-agency_kit_logos.zip and on the site; the WebMs here
+  carry the same transparent cuts.
 `
 
 const zipEntries = (rels, prefix = '', note = '') => [
@@ -178,4 +184,4 @@ writeFileSync(MANIFEST, `${JSON.stringify(manifest, null, 2)}\n`)
 
 const mb = (n) => `${(n / 1024 / 1024).toFixed(1)} MB`
 for (const g of groups) console.log(`${g.id.padEnd(10)} ${String(g.count).padStart(4)} listed  ${g.zip ? `${mb(g.zip.bytes).padStart(8)} ZIP (${g.zip.files} files)` : '  (empty, no ZIP)'}`)
-console.log(`full kit   ${mb(full.length)} (${fullRels.length} files; ${everything.length - fullRels.length} left out: illustration WebP twins, Möbius stills, creative ads, 1080 px motion GIFs) · ${listed.length} files listed in src/data/assets.generated.json`)
+console.log(`full kit   ${mb(full.length)} (${fullRels.length} files; ${everything.length - fullRels.length} left out: illustration WebP twins, Möbius stills, creative ads, 1080 px motion GIFs, logo animation MOVs) · ${listed.length} files listed in src/data/assets.generated.json`)

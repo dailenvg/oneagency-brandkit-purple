@@ -14,47 +14,75 @@
 :root{--navy:#020257;--mint:#00fab3;--violet:#6203d0;--violet-light:#a08cec;--text:#ffffff;--text-2:#c2cbde;--on-accent:#020257;--edge:#223a7a;--surface:#020257}
 *{box-sizing:border-box;margin:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
-#ad{position:relative;display:block;width:1080px;height:1920px;overflow:hidden;color:var(--text);text-decoration:none;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.stack{position:absolute;inset:120px;display:flex;flex-direction:column;justify-content:center;gap:84px;align-items:center;text-align:center}
-.logo{display:block;width:480px;height:auto}
-.bar{display:block;height:8px;width:180px;border-radius:8px;background:linear-gradient(90deg,var(--mint) 0%,var(--violet) 100%);transform-origin:left center;transform:scaleX(0)}
+#ad{position:relative;display:block;width:1080px;height:1920px;overflow:hidden;color:var(--text);text-decoration:none;font-family:Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:var(--navy)}
+.glow{position:absolute;border-radius:50%;pointer-events:none;opacity:0}
+#glow-art{left:90px;top:130px;width:900px;height:900px;background:radial-gradient(circle,color-mix(in srgb,var(--violet) 62%,transparent) 0%,color-mix(in srgb,var(--violet) 22%,transparent) 38%,transparent 68%)}
+#glow-intro{left:50%;top:50%;width:902.0000000000001px;height:902.0000000000001px;margin:-451.00000000000006px 0 0 -451.00000000000006px;background:radial-gradient(circle,color-mix(in srgb,var(--violet) 45%,transparent) 0%,transparent 65%)}
+#dots{position:absolute;left:165px;top:205px;width:750px;height:750px;opacity:0;background-image:radial-gradient(color-mix(in srgb,var(--violet-light) 55%,transparent) 1.6px,transparent 2.2px);background-size:30px 30px;-webkit-mask-image:radial-gradient(closest-side,#000 30%,transparent);mask-image:radial-gradient(closest-side,#000 30%,transparent)}
+#brand{position:absolute;left:80px;top:220px;width:340px;transform-origin:0 0}
+.logo{display:block;width:100%;height:auto;overflow:visible}
+.art{position:absolute;left:290px;top:330px;width:500px;height:500px}
+.item{position:absolute;display:block;height:auto;transform-origin:50% 60%;opacity:0}
+.block{position:absolute;display:flex;flex-direction:column;gap:34px}
+#top{left:80px;top:860px;width:920px;align-items:center;text-align:center}
+#foot{left:80px;bottom:340px;width:920px;align-items:center;text-align:center}
+
+
 .eyebrow{font-family:Geist;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;color:var(--mint)}
-.tag{display:inline-block;padding:12px 24px 10px;border:2px solid color-mix(in srgb,var(--text) 70%,transparent);font-family:Geist;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;letter-spacing:0.32em;color:var(--text)}
-.headline{font-family:Unbounded;font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-0.02em;max-width:900px;text-wrap:balance}
+.tag{display:inline-block;padding:12px 22px 10px;border:2px solid color-mix(in srgb,var(--mint) 70%,transparent);border-radius:999px;font-family:Geist;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;color:var(--mint)}
+.headline{font-family:Unbounded;font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-0.02em;text-wrap:balance}
 .acc{color:var(--mint)}
-.sub{font-family:Geist;font-weight:500;font-size:52px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-2);max-width:860px;text-wrap:balance}
-.attr{font-family:Geist;font-weight:500;font-size:52px;line-height:1.14;letter-spacing:-0.015em;font-weight:700;color:var(--text)}
-.cta{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;background:var(--mint);color:var(--on-accent);font-family:Geist;font-weight:600;font-size:44px;line-height:1.2;letter-spacing:-0.01em;padding:30px 60px;opacity:0}
+.sub{font-family:Geist;font-weight:500;font-size:52px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-2);text-wrap:balance}
+.body{font-family:Geist;font-weight:400;font-size:38px;line-height:1.35;letter-spacing:0em;color:var(--text-2);text-wrap:balance}
+.attr{font-family:Geist;font-weight:400;font-size:38px;line-height:1.35;letter-spacing:0em;font-weight:700;color:var(--text)}
+.cta{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;gap:18px;border-radius:999px;background:var(--mint);color:var(--on-accent);font-family:Geist;font-weight:600;font-size:44px;line-height:1.2;letter-spacing:-0.01em;padding:28px 52px;opacity:0;box-shadow:0 18px 60px color-mix(in srgb,var(--mint) 30%,transparent)}
+.cta svg{width:34px;height:34px}
 .small{font-family:Geist;font-weight:400;font-size:24px;line-height:1.4;letter-spacing:0em;color:var(--text-2)}
-.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));row-gap:84px;width:100%}
-.stat{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;padding-inline:16px;opacity:0}
-.stat:nth-child(even)::before{content:"";position:absolute;left:0px;top:6%;bottom:6%;width:1px;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--mint) 70%,transparent) 30%,color-mix(in srgb,var(--violet-light) 70%,transparent) 70%,transparent)}
-.num{font-family:Unbounded;font-weight:600;font-size:70px;line-height:1.1;letter-spacing:-0.02em;color:var(--mint)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:47.599999999999994px 68px;list-style:none;padding:0}
+.stat{position:relative;display:flex;flex-direction:column;gap:6px;padding-left:24px;opacity:0}
+.stat::before{content:"";position:absolute;left:0;top:6%;bottom:6%;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--mint),var(--violet-light))}
+.num{font-family:Unbounded;font-weight:600;font-size:70px;line-height:1.1;letter-spacing:-0.02em;color:var(--mint);font-variant-numeric:tabular-nums;white-space:nowrap}
 .label{font-family:Geist;font-weight:500;font-size:30px;line-height:1.25;letter-spacing:0em}
-.line{display:block;width:100%;height:220px;overflow:visible}
-.line path{opacity:0}
-.line circle{transform-box:fill-box;transform-origin:center;opacity:0}
-.laurel{position:relative;display:grid;place-items:center;width:340px;height:340px;opacity:0}
-.laurel img{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
-.laurel b{position:relative;font-family:Unbounded;font-weight:600;font-size:65px;letter-spacing:.04em}
+.scan{position:absolute;left:-6%;width:112%;height:5px;border-radius:9px;background:linear-gradient(90deg,transparent,var(--mint) 20%,#fff 50%,var(--mint) 80%,transparent);box-shadow:0 0 28px 6px color-mix(in srgb,var(--mint) 55%,transparent);opacity:0}
+.scan::before{content:"";position:absolute;left:8%;right:8%;bottom:100%;height:140px;background:linear-gradient(0deg,color-mix(in srgb,var(--mint) 22%,transparent),transparent)}
+.check{position:absolute;width:66px;height:66px;margin:-33px 0 0 -33px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 6px color-mix(in srgb,var(--mint) 25%,transparent),0 12px 30px color-mix(in srgb,var(--navy) 70%,transparent);opacity:0}
+.check svg{display:block;width:100%;height:100%}
+.ring{position:absolute;width:105.60000000000001px;height:105.60000000000001px;margin:-52.800000000000004px 0 0 -52.800000000000004px;border-radius:50%;border:4px solid var(--mint);opacity:0}
+.tipdot{position:absolute;width:33px;height:33px;margin:-16.5px 0 0 -16.5px;border-radius:50%;background:#fff;box-shadow:0 0 30px 10px var(--mint);opacity:0}
+.rays{position:absolute;left:-30%;top:-30%;width:160%;height:160%;border-radius:50%;opacity:0;background:repeating-conic-gradient(from 0deg,color-mix(in srgb,var(--violet-light) 30%,transparent) 0deg 5deg,transparent 5deg 15deg);-webkit-mask-image:radial-gradient(closest-side,#000 15%,transparent 75%);mask-image:radial-gradient(closest-side,#000 15%,transparent 75%)}
+.laurel{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.spark{position:absolute;opacity:0;color:#fff}
+.spark svg{display:block;width:100%;height:100%;filter:drop-shadow(0 0 10px var(--mint))}
 .wipe{position:relative;display:inline-block}
-.sweep{position:absolute;top:-10%;bottom:-10%;left:0;width:14px;background:linear-gradient(180deg,var(--mint) 0%,var(--violet) 100%);opacity:0}
-.corner{position:absolute;top:120px;right:120px;width:480px;height:auto}
-.row{display:flex;align-items:center;gap:10px}
+.sweep{position:absolute;top:-10%;bottom:-10%;left:0;width:10px;background:linear-gradient(180deg,var(--mint) 0%,var(--violet) 100%);opacity:0}
 </style>
 </head>
 <body>
-<a id="ad" href="https://oneagency.com" target="_blank" rel="noopener">
-
-<div class="stack">
-  <div class="laurel" id="laurel"><img src="laurel.svg" alt=""><b>2026</b></div>
+<a id="ad" href="https://oneagency.com" target="_blank" rel="noopener" aria-label="ONE Agency: Best AI Product">
+<div class="glow" id="glow-art"></div>
+<div class="glow" id="glow-intro"></div>
+<div id="dots"></div>
+<div class="art" id="art">
+  <span class="rays" id="rays"></span>
+  <img class="laurel" id="laurel" src="laurel.svg" alt="">
+  <img class="item" id="item-review-star" src="review-star.png" alt="" style="left:125.0px;top:116.6px;width:250.0px">
+  <span class="spark" id="spark-0" style="left:17.5px;top:67.5px;width:45.0px;height:45.0px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg></span>
+  <span class="spark" id="spark-1" style="left:447.5px;top:42.5px;width:35.0px;height:35.0px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg></span>
+  <span class="spark" id="spark-2" style="left:465.0px;top:285.0px;width:50.0px;height:50.0px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg></span>
+  <span class="spark" id="spark-3" style="left:-5.0px;top:335.0px;width:30.0px;height:30.0px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg></span>
+  <span class="spark" id="spark-4" style="left:297.5px;top:-32.5px;width:25.0px;height:25.0px"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z" fill="currentColor"/></svg></span>
+</div>
+<div class="block" id="top">
   <p class="tag" id="eyebrow">Winner</p>
   <h1 class="headline" id="headline">Best AI Product</h1>
-  <p class="sub" id="sub">2026 ARDY Awards, American Resort Development Association</p>
+  <p class="body" id="sub">2026 ARDY Awards, American Resort Development Association</p>
   <p class="wipe"><span class="attr" id="attr">Awarded to ConversionIQ.ai</span><span class="sweep" id="sweep" aria-hidden="true"></span></p>
-  <span class="cta" id="cta">Talk to ONE Agency</span>
+</div>
+<div class="block" id="foot">
+  <span class="cta" id="cta">Talk to ONE Agency<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
   <p class="small" id="small">(689) 205-9923 · oneagency.com</p>
-  <img class="logo" id="logo" src="logo-horizontal.svg" alt="ONE Agency" style="width:300px">
+</div>
+<div id="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="2956.67" height="330.42" viewBox="0 0 2956.67 330.42" fill="none" role="img" aria-label="ONE Agency"><path transform="translate(0 0)" d="M492 0.160156H515.295C522.92 0.160173 530.324 2.72376 536.317 7.43848L833.405 241.158C849.421 250.181 867.58 255 886.167 255H935.512V255.082H1223.2V330.424H865.504C837.306 330.424 809.909 321.039 787.634 303.749L527.065 101.5L498 76H407.5V75.8838H160.356C118.462 75.884 84.5003 109.851 84.5 151.751V178.249C84.5003 220.149 118.462 254.116 160.356 254.116H331.644C373.538 254.116 407.5 220.149 407.5 178.249V104H492V179.636C492 262.679 424.689 330 341.656 330H150.344C67.3114 330 9.8946e-05 262.679 0 179.636V150.364C9.89717e-05 67.3206 67.3114 4.94866e-05 150.344 0H492V0.160156ZM1223.2 75.502H902.922V127.105H1175.72V202.963H902.922V232H886.167C866.715 232 847.859 225.289 832.781 212.999L825 206.656V0.160156H1223.2V75.502Z" fill="#00fab3"/><path transform="translate(1333 73) scale(1)" d="M416.442 0C430.912 1.50106e-05 443.991 1.85525 455.678 5.56543C467.365 9.09012 477.383 14.2846 485.73 21.1484C494.264 28.0123 501.035 36.3605 506.044 46.1924C511.238 56.0243 514.392 67.2478 515.505 79.8623H471.261C469.22 67.6187 463.562 58.2506 454.286 51.7578C445.011 45.265 432.489 42.0186 416.721 42.0186H381.659C364.778 42.0186 351.607 46.3777 342.146 55.0967C332.87 63.8155 328.233 76.0591 328.232 91.8271C328.232 107.595 332.87 119.84 342.146 128.559C351.607 137.278 364.778 141.637 381.659 141.637H429.242C452.431 141.637 464.025 133.104 464.025 116.037V103.793H515.505V180.872H473.765V168.907H470.982C457.255 178.739 439.353 183.655 417.277 183.655H381.659C367.189 183.655 353.925 181.522 341.867 177.255C329.995 172.988 319.698 166.867 310.979 158.89C302.446 150.913 295.769 141.266 290.945 129.95C286.122 118.634 283.71 105.926 283.71 91.8271C283.71 77.7286 285.936 65.021 290.389 53.7051C295.026 42.3891 301.519 32.7425 309.867 24.7656C318.215 16.7889 328.418 10.6671 340.476 6.40039C352.534 2.13368 366.076 9.37381e-06 381.103 0H416.442ZM1249.99 0C1264.46 2.54437e-05 1277.53 1.85526 1289.22 5.56543C1300.91 9.09009 1310.93 14.2847 1319.27 21.1484C1327.81 28.0123 1334.58 36.3604 1339.59 46.1924C1342.41 51.5387 1344.63 57.2967 1346.25 63.4658H1298.91C1296.1 58.8638 1292.41 54.9606 1287.83 51.7578C1278.55 45.265 1266.03 42.0186 1250.26 42.0186H1215.2C1198.32 42.0186 1185.15 46.3778 1175.69 55.0967C1166.41 63.8155 1161.78 76.0591 1161.78 91.8271C1161.78 107.595 1166.41 119.84 1175.69 128.559C1185.15 137.278 1198.32 141.637 1215.2 141.637H1250.26C1266.03 141.637 1278.55 138.39 1287.83 131.897C1292.63 128.536 1296.46 124.403 1299.32 119.501H1346.39C1344.76 125.866 1342.5 131.854 1339.59 137.463C1334.58 147.295 1327.81 155.643 1319.27 162.507C1310.93 169.371 1300.91 174.658 1289.22 178.368C1277.53 181.893 1264.46 183.655 1249.99 183.655H1214.65C1199.62 183.655 1186.08 181.522 1174.02 177.255C1161.96 172.988 1151.76 166.959 1143.41 159.168C1135.06 151.191 1128.57 141.544 1123.93 130.229C1119.48 118.727 1117.25 105.926 1117.25 91.8271C1117.25 77.7286 1119.48 65.021 1123.93 53.7051C1128.57 42.3892 1135.06 32.7425 1143.41 24.7656C1151.76 16.7889 1161.96 10.6671 1174.02 6.40039C1186.08 2.13367 1199.62 0 1214.65 0H1249.99ZM240.142 180.872H192.837L175.307 148.315H64.5566L47.3047 180.872H0L93.4971 2.7832H146.367L240.142 180.872ZM763.69 43.4092H628.732V71.2363H738.09V112.141H628.732V140.246H763.69V180.872H586.714V2.7832H763.69V43.4092ZM1001.38 121.323H1003.88V2.7832H1045.9V180.872H1001.38L882.001 62.332H879.496V180.872H837.479V2.7832H882.001L1001.38 121.323ZM1506.25 72.0713H1508.75L1569.13 2.7832H1623.67L1528.23 114.367V180.872H1486.49V114.089L1391.32 2.7832H1445.86L1506.25 72.0713ZM85.7051 107.688H154.437L121.323 45.3574H118.818L85.7051 107.688Z" fill="#ffffff"/></svg>
 </div>
 </a>
 <script src="one-motion.js"></script>
@@ -64,30 +92,67 @@ document.getElementById('ad').addEventListener('click', function (e) { e.prevent
 ;(function () {
   var M = window.OneMotion
   var $ = function (id) { return document.getElementById(id) }
+  var all = function (sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)) }
   var el = {
-    logo: $('logo'), bar: $('bar'), eyebrow: $('eyebrow'), headline: $('headline'), sub: $('sub'),
-    attr: $('attr'), sweep: $('sweep'), laurel: $('laurel'), cta: $('cta'), small: $('small'),
-    linePath: $('line-path'), lineDot: $('line-dot'), lineRing: $('line-ring'),
-    stats: Array.prototype.slice.call(document.querySelectorAll('.stat'))
+    brand: $('brand'), eyebrow: $('eyebrow'), headline: $('headline'), sub: $('sub'), attr: $('attr'), sweep: $('sweep'),
+    cta: $('cta'), small: $('small'), glowArt: $('glow-art'), glowIntro: $('glow-intro'), dots: $('dots'), scan: $('scan'),
+    rays: $('rays'), laurel: $('laurel'), tipDot: $('tip-dot'), tipRing: $('tip-ring'),
+    items: all('.item'), checks: all('.check'), stats: all('.stat'), sparks: all('.spark')
+  }
+  var css = getComputedStyle(document.documentElement)
+  var v = function (n) { return css.getPropertyValue(n).trim() }
+  var logo, from
+  function open(t) {
+  M.logoReveal(logo, t, 0, 1.3)
+  M.dock(el.brand, t, 1.85, from, 0.7)
+  var intro = M.seg(t, 0.4, 1.4) * (1 - M.seg(t, 1.9, 2.6))
+  el.glowIntro.style.opacity = (0.9 * intro).toFixed(3)
+  el.glowArt.style.opacity = (0.95 * M.easeOutCubic(M.seg(t, 1.9, 3.1))).toFixed(3)
+  el.dots.style.opacity = (0.8 * M.seg(t, 2.3, 3.3)).toFixed(3)
+  }
+  function story(t) {
+  var rays = M.seg(t, 2.0, 2.9)
+  el.rays.style.opacity = (0.9 * M.easeOutCubic(rays)).toFixed(3)
+  el.rays.style.transform = 'rotate(' + (40 * M.easeOutCubic(M.seg(t, 2.0, 5.5))).toFixed(2) + 'deg) scale(' + (0.7 + 0.3 * M.easeOutCubic(rays)).toFixed(4) + ')'
+  var grow = M.easeOutCubic(M.seg(t, 2.25, 3.25))
+  el.laurel.style.opacity = M.seg(t, 2.25, 2.5).toFixed(3)
+  el.laurel.style.clipPath = grow >= 1 ? 'none' : 'inset(' + ((1 - grow) * 100).toFixed(2) + '% 0 0 0)'
+  var star = el.items[0]
+  var f = M.seg(t, 2.4, 3.6)
+  var e = M.easeOutCubic(f)
+  star.style.opacity = M.clamp01(f * 4).toFixed(3)
+  star.style.transform = f >= 1 ? 'none' : 'perspective(900px) rotateY(' + (540 * (1 - e)).toFixed(2) + 'deg) scale(' + (0.35 + 0.65 * M.backOut(1.4)(f)).toFixed(4) + ')'
+  el.sparks.forEach(function (spark, i) {
+    var p = M.seg(t, 3.3 + i * 0.14, 3.3 + i * 0.14 + 0.7)
+    var s = p <= 0 ? 0 : 0.7 + 0.6 * Math.sin(Math.PI * Math.min(1, p * 1.25)) * (1 - p)
+    spark.style.opacity = M.clamp01(p * 3).toFixed(3)
+    spark.style.transform = 'scale(' + s.toFixed(4) + ') rotate(' + (90 * (1 - M.easeOutCubic(p))).toFixed(2) + 'deg)'
+  })
+  M.pop(el.eyebrow, t, 2.9)
+  M.rise(el.headline, t, 3.1, { accent: [1] })
+  M.rise(el.sub, t, 3.7)
+  M.wipe({ sweep: el.sweep, to: el.attr, width: el.attr.offsetWidth }, t, 4.3)
+  M.pop(el.cta, t, 4.9)
+  M.rise(el.small, t, 5.3)
   }
   function render(t) {
-  M.pop(el.laurel, t, 0.1)
-  M.hop(el.eyebrow, t, 0.5)
-  M.rise(el.headline, t, 0.85, { accent: [1] })
-  M.rise(el.sub, t, 1.5)
-  M.wipe({ sweep: el.sweep, to: el.attr, width: el.attr.offsetWidth }, t, 2.3)
-  M.logoIn(el.logo, t, 2.7)
-  M.pop(el.cta, t, 3.2)
-  M.rise(el.small, t, 3.6)
+    open(t)
+    story(t - 0.35)
   }
   var params = new URLSearchParams(location.search)
   var still = params.has('export') || params.has('t')
-  var ad = M.player(render, { duration: 8, autoplay: false })
-  document.fonts.ready.then(function () {
+  var ready = Promise.all([document.fonts.ready].concat(all('img').map(function (img) { return img.decode ? img.decode().catch(function () {}) : null })))
+  var ad
+  ready.then(function () {
+    logo = M.prepareLogo(el.brand.querySelector('svg'), { from: v('--mint'), to: v('--violet-light'), comet: v('--mint'), glint: '#ffffff' })
+    var r = el.brand.getBoundingClientRect()
+    var k = 820 / r.width
+    from = { x: (1080 - 820) / 2 - r.left, y: (1920 - r.height * k) / 2 - r.top, scale: k }
+    ad = M.player(render, { duration: 11, autoplay: false })
     if (params.has('t')) ad.seek(Number(params.get('t')))
     else if (!still) ad.play()
   })
-  window.oneAd = { duration: 8, width: 1080, height: 1920, seek: ad.seek, ready: document.fonts.ready }
+  window.oneAd = { duration: 11, width: 1080, height: 1920, seek: function (t) { ad.seek(t) }, ready: ready }
 })()
 </script>
 </body>
