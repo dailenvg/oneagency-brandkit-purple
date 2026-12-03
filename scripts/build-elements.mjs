@@ -59,10 +59,10 @@ const BAR = TOKENS.find((t) => t.name === '--gradient').stops.map((s) => s.split
 /* ------------------------------------------------------------------ fonts */
 
 const FACES = {
+  'Geist-400': ['Geist', 400, 'geist-400.woff2'],
   'Geist-500': ['Geist', 500, 'geist-500.woff2'],
   'Geist-600': ['Geist', 600, 'geist-600.woff2'],
   'Geist-700': ['Geist', 700, 'geist-700.woff2'],
-  'Unbounded-600': ['Unbounded', 600, 'unbounded-600.woff2'],
 }
 const fontFace = (key) => {
   const [family, weight, file] = FACES[key]
@@ -130,11 +130,11 @@ function statBar() {
   const cols = AD_COPY_PROOF.map((s, i) => {
     const cx = col * i + col / 2
     const divider = i ? `<rect x="${col * i}" y="10" width="2" height="170" fill="url(#div)"/>` : ''
-    return `${divider}<text x="${cx}" y="96" text-anchor="middle" font-family="Unbounded" font-weight="600" font-size="62" letter-spacing="-1.2" fill="${C.mint}">${esc(s.value)}</text>
+    return `${divider}<text x="${cx}" y="96" text-anchor="middle" font-family="Geist" font-weight="700" font-size="68" letter-spacing="-2" fill="${C.mint}">${esc(s.value)}</text>
 <text x="${cx}" y="150" text-anchor="middle" font-family="Geist" font-weight="500" font-size="26" fill="${C.text}">${esc(s.label)}</text>`
   }).join('')
   const legal = `<text x="${w / 2}" y="252" text-anchor="middle" font-family="Geist" font-weight="500" font-size="22" fill="${C.text2}">${esc(LEGAL)}</text>`
-  return svg(w, h, fontStyle(['Unbounded-600', 'Geist-500']) + cols + legal, defs)
+  return svg(w, h, fontStyle(['Geist-700', 'Geist-500']) + cols + legal, defs)
 }
 
 const laurelPaths = () =>
@@ -151,7 +151,7 @@ async function awardBadge(measure) {
   const pad = 48
   const title = 'Best AI Product'
   const org = '2026 ARDY AWARDS · AMERICAN RESORT DEVELOPMENT ASSOCIATION'
-  const titleW = await measure(title, '600 48px Unbounded', -1)
+  const titleW = await measure(title, '700 52px Geist', -1.8)
   const orgW = await measure(org, '600 16px Geist', 16 * 0.16)
   const toW = await measure('ConversionIQ.ai', '700 32px Geist')
   const mid = Math.ceil(Math.max(titleW, orgW))
@@ -162,26 +162,53 @@ async function awardBadge(measure) {
   const body = `<rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="24" fill="${C.navy}"/>
 <rect x="0" y="0" width="${w}" height="2" fill="url(#bar)" fill-opacity="0.7"/><rect x="0" y="${h - 2}" width="${w}" height="2" fill="url(#bar)" fill-opacity="0.7"/>
 <g color="${C.text}" transform="translate(${pad} 40) scale(1.333)" fill-opacity="0.9">${laurelPaths()}</g>
-<text x="${pad + 80}" y="${h / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-family="Unbounded" font-weight="600" font-size="24" fill="${C.text}">2026</text>
+<text x="${pad + 80}" y="${h / 2 + 2}" text-anchor="middle" dominant-baseline="central" font-family="Geist" font-weight="700" font-size="26" fill="${C.text}">2026</text>
 ${rule(x1 - pad / 2)}
 <rect x="${x1}" y="46" width="112" height="28" fill="none" stroke="${C.text}" stroke-opacity="0.7"/>
 <text x="${x1 + 56}" y="61" text-anchor="middle" dominant-baseline="central" font-family="Geist" font-weight="700" font-size="13" letter-spacing="4.2" fill="${C.text}">WINNER</text>
-<text x="${x1}" y="140" font-family="Unbounded" font-weight="600" font-size="48" letter-spacing="-1" fill="${C.text}">${title}</text>
+<text x="${x1}" y="140" font-family="Geist" font-weight="700" font-size="52" letter-spacing="-1.8" fill="${C.text}">${title}</text>
 <text x="${x1}" y="184" font-family="Geist" font-weight="600" font-size="16" letter-spacing="2.56" fill="${C.text2}">${esc(org)}</text>
 ${rule(x2)}
 <text x="${x2 + pad}" y="106" font-family="Geist" font-weight="700" font-size="13" letter-spacing="3.6" fill="${C.text2}">AWARDED TO</text>
 <text x="${x2 + pad}" y="148" font-family="Geist" font-weight="700" font-size="32" fill="${C.text}">ConversionIQ.ai</text>`
   const defs = linear('bar', BAR.map((c, i) => [i / (BAR.length - 1), c]))
-  return svg(w, h, fontStyle(['Geist-600', 'Geist-700', 'Unbounded-600']) + body, defs)
+  return svg(w, h, fontStyle(['Geist-600', 'Geist-700']) + body, defs)
 }
 
 /* ------------------------------------------------------------------ kit graphics (src/kit/graphics) */
 
 const TONE_OF = { 'on-dark': 'dark', 'on-light': 'light' }
 
-/** Embeds the faces a graphic's text uses, and drops the hub-only motion hooks. */
+const NAMED_WEIGHTS = { normal: 400, bold: 700 }
+const attr = (attrs, name) => attrs.match(new RegExp(`\\s${name}="([^"]*)"`))?.[1]
+
+/**
+ * The Geist weights a graphic's text is set in: walks the markup, inheriting font-family and font-weight from parent
+ * groups like SVG does, and counts text with no weight as 400. Fails on a weight the kit has no file for.
+ */
+function geistWeights(markup) {
+  const weights = new Set()
+  const stack = [{ family: '', weight: 400 }]
+  for (const [, close, tag, attrs, selfClose] of markup.matchAll(/<(\/?)([a-zA-Z]+)([^>]*?)(\/?)>/g)) {
+    if (close) {
+      stack.pop()
+      continue
+    }
+    const parent = stack.at(-1)
+    const rawWeight = attr(attrs, 'font-weight')
+    const style = { family: attr(attrs, 'font-family') ?? parent.family, weight: rawWeight ? (NAMED_WEIGHTS[rawWeight] ?? Number(rawWeight)) : parent.weight }
+    if ((tag === 'text' || tag === 'tspan') && style.family.includes('Geist')) {
+      if (!FACES[`Geist-${style.weight}`]) throw new Error(`No Geist ${style.weight} file for graphic text`)
+      weights.add(style.weight)
+    }
+    if (!selfClose) stack.push(style)
+  }
+  return [...weights].sort()
+}
+
+/** Embeds the Geist weights a graphic's text uses, and drops the hub-only motion hooks. */
 function finishGraphic(markup) {
-  const faces = [markup.includes('font-family="Unbounded"') && 'Unbounded-600', markup.includes('font-family="Geist"') && 'Geist-500', markup.includes('font-family="Geist"') && 'Geist-600'].filter(Boolean)
+  const faces = geistWeights(markup).map((w) => `Geist-${w}`)
   const clean = markup.replace(/ data-anim="[a-z]+"/g, '')
   return `${faces.length ? clean.replace(/^(<svg[^>]*>)/, `$1${fontStyle(faces)}`) : clean}\n`
 }

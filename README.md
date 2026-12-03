@@ -2,7 +2,7 @@
 
 The hosted ONE Agency brand kit: guidelines plus every downloadable asset (logos, colour, type, motion, templates,
 imagery, copy, glass and texture). Digital only: RGB, px, SVG/PNG/JPG/WebP and web fonts. Version 2.0, 2026-11-20,
-rebranded to the new identity: the moodboard's palette and logo, Unbounded and Geist, and concept 01 "Nova" for the
+rebranded to the new identity: the moodboard's palette and logo, Geist as the single brand face, and concept 01 "Nova" for the
 Frames in orbit pattern, the photo set, radii and UI motion timing. No glow, halo or backlight effects anywhere.
 
 ## The hub (v2.0)
@@ -50,7 +50,7 @@ in `design/source/rebrand/`:
 
 Five colours, white and the logo gradient are the board's; Plum Night and Lavender come from concept 01 "Nova". Everything else is computed and labelled derived wherever
 it appears: the system colours (surfaces, text greys, edges, `--violet-light`, pressed steps), the tint/shade ramps,
-the hub's light theme and the highlight band tokens. Type is Unbounded (display and numerals) and Geist (body); Lato
+the hub's light theme and the highlight band tokens. Type is Geist alone (700 for display and numerals, 400 to 600 for body); Lato
 and Metal are retired. Radii, the "Frames in orbit" pattern, the photo set (Unsplash, ids in
 `src/data/imagery-photos.ts`) and the UI motion tokens come from concept 01 "Nova" (`one-agency-rebrand-v2`). The
 brand moves follow the film "ONE Agency: The Free Business Audit". The glass style was first codified from nine ONE
@@ -76,7 +76,7 @@ Playwright (asset rendering). Python 3 with `fonttools` and `brotli` for the fon
 | `npm run lint` | oxlint (generated bundles in `public/kit/motion` are ignored). |
 | `npm run kit` | Regenerates every kit asset below, in order. |
 | `npm run kit:tokens` | `scripts/extract-tokens.mjs`: builds `src/data/tokens.ts`, `src/styles/tokens.css` and `public/kit/colour/one-agency_tokens_web.{css,json}` from `design/source/rebrand/brand-tokens.json` (board and derived tokens, ramps, WCAG contrast table). |
-| `npm run kit:fonts` | `scripts/fetch-fonts.py`: downloads Geist 400/500/600/700 (vercel/geist-font v1.9.2) and Unbounded 500/600/700 (static instances of the google/fonts variable font) with their OFL licences. Full TTF + WOFF2 to `public/kit/fonts/`, Latin WOFF2 subsets (Geist, Unbounded 600, and Sora, the hub's own face for token and file names, not a brand face) to `src/assets/fonts/`. Removes font files it no longer writes. |
+| `npm run kit:fonts` | `scripts/fetch-fonts.py`: downloads Geist 400/500/600/700 (vercel/geist-font v1.9.2) with its OFL licence. Full TTF + WOFF2 to `public/kit/fonts/`, Latin WOFF2 subsets of Geist and Sora (the hub's own face for token and file names, not a brand face) to `src/assets/fonts/`. Removes font files it no longer writes. |
 | `npm run kit:logos` | `scripts/build-logos.mjs`: from the moodboard masters, the horizontal (primary), stacked, wordmark and mark lockups in four variants (gradient on light, Mint and white on navy, Navy, white) as SVG + PNG @1x/@2x/@4x, the three app tiles, favicons, social avatar and OG image to `public/kit/logos/`, plus `src/data/logos.ts`. Add `-- --contact <file.png>` for a review contact sheet. Needs `kit:tokens` and `kit:fonts` first. |
 | `npm run kit:motion` | `scripts/build-motion.mjs`: bundles the framework-free motion runtime to `public/kit/motion/one-motion.{js,mjs}`. |
 | `npm run kit:elements` | `scripts/build-elements.mjs`: graphic elements as SVG + PNG and the Phosphor ad icons to `public/kit/elements/` (list in `src/data/elements.ts`). The signature devices, patterns (including Frames in orbit) and illustrations are the React components in `src/kit/graphics/`, rendered to static SVG through Vite's SSR loader, once on dark and once on light. |
@@ -86,9 +86,9 @@ Playwright (asset rendering). Python 3 with `fonttools` and `brotli` for the fon
 | `npm run kit:logo-motion` | `scripts/build-logo-animation.mjs` writes the logo animation's HTML source (`public/kit/logos/animation/source/`, the kit's logo SVGs inlined and revealed by `OneMotion.logoReveal`; `?lockup=horizontal\|stacked&ground=navy\|light\|transparent`); `scripts/export-logo-animation.mjs` renders every cut in `src/data/logo-animation.ts` to MP4, GIF, end-frame PNG and, for the transparent cuts, ProRes 4444 MOV and VP9 WebM with alpha. Needs ffmpeg. |
 | `npm run kit:motion-ads` | `scripts/build-motion-ads.mjs` writes the nine HTML5 ads (3 concepts x 1080x1920, 1080x1080, 300x250) to `public/kit/motion/ads/` plus an HTML5 ZIP each. Each opens with the logo animation, docks the logo, then animates the kit's glass illustrations (cropped and sized per format with Pillow). `scripts/export-motion-ads.mjs` renders them frame by frame (Playwright, `oneAd.seek(t)`, shared code in `scripts/lib/render-frames.mjs`) to MP4 (ffmpeg), GIF (300x250 under 3 MB) and an end-frame PNG in `public/kit/motion/exports/`. Without ffmpeg it writes end frames only. `node scripts/export-motion-ads.mjs --stills` renders end frames only. |
 | `npm run kit:references` | `scripts/copy-references.mjs [folder]`: copies the three reference ads (default `../Ads`) to `public/kit/references/one-agency_reference-ad_[slug]_[size]x[size].png` and writes WebP previews to `public/previews/references/` (display only). Names and alt text live in `src/data/glass-references.ts`. Skips when the folder is not there. |
-| `npm run kit:ads` | `scripts/import-magnific-ads.py --manifest`: lists the creative ads on disk in `src/data/ads-creative.generated.json` for the Ads view. The ads are designed in Magnific, not in code: one Designer document per concept ("ONE Agency ad – [name]", ONE Agency Brand Kit project, folder "Frosted glass ads") with four pages, square 1080x1080, portrait 1080x1350, story 1080x1920 and landscape 1200x627. The glass art in each is generated in Magnific (Nano Banana 2.1, frosted glass on a flat brand ground, no text); the copy is live Unbounded and Geist type from `src/data/ad-creative.ts`, so it stays verbatim and editable. After editing a design, export it as PNG and run `python3 scripts/import-magnific-ads.py [concept] [export.zip]`: it writes `public/kit/ads/creative/[concept]/one-agency_ad-[concept]_[WxH].{png,webp}` and refreshes the manifest. |
+| `npm run kit:ads` | `scripts/import-magnific-ads.py --manifest`: lists the creative ads on disk in `src/data/ads-creative.generated.json` for the Ads view. The ads are designed in Magnific, not in code: one Designer document per concept ("ONE Agency ad – [name]", ONE Agency Brand Kit project, folder "Frosted glass ads") with four pages, square 1080x1080, portrait 1080x1350, story 1080x1920 and landscape 1200x627. The glass art in each is generated in Magnific (Nano Banana 2.1, frosted glass on a flat brand ground, no text); the copy is live type from `src/data/ad-creative.ts`, so it stays verbatim and editable. The kit now sets that copy in Geist; the current Magnific designs and their exports still use Unbounded. After editing a design, export it as PNG and run `python3 scripts/import-magnific-ads.py [concept] [export.zip]`: it writes `public/kit/ads/creative/[concept]/one-agency_ad-[concept]_[WxH].{png,webp}` and refreshes the manifest. |
 | `npm run kit:optimise` | `scripts/optimise-pngs.py public/kit`: lossless re-encode of every kit PNG (oxipng level 6 with `pyoxipng`, else Pillow), written only when the decoded pixels match the original exactly and the file is smaller. Content credentials are always preserved: any PNG carrying C2PA (a caBX chunk or a C2PA JUMBF box) is left untouched, so the reference ads stay byte copies of the source ads. |
-| `npm run kit:og` | `scripts/build-og-image.mjs`: the hub's own link preview, `public/og/one-agency_brand-kit_og-image_1200x630.jpg`, composed from the energy Möbius still, the horizontal logo on navy, Unbounded and Geist. Not a kit download and never zipped. Needs `kit:logos` and `kit:mobius` first. |
+| `npm run kit:og` | `scripts/build-og-image.mjs`: the hub's own link preview, `public/og/one-agency_brand-kit_og-image_1200x630.jpg`, composed from the energy Möbius still, the horizontal logo on navy and Geist type. Not a kit download and never zipped. Needs `kit:logos` and `kit:mobius` first. |
 | `npm run kit:zips` | `scripts/build-zips.mjs`: ZIPs every group to `public/kit/zips/one-agency_kit_[group].zip` and `one-agency_kit_full.zip`, and writes the asset list `src/data/assets.generated.json`, the hub's only source for file sizes (it runs last, after `kit:optimise`, so sizes always match the files). Rerun it whenever files change (for example after the Magnific export lands). |
 
 ## Structure
@@ -118,7 +118,7 @@ src/
 | --- | --- |
 | `logos/` | `horizontal/`, `stacked/`, `wordmark/`, `mark/` (each in `on-light`, `on-navy`, `navy`, `white`), `tile/` (Sky, Navy, Mint app tiles), `favicon/`, `social/`; `animation/` the logo animation renders and its HTML `source/` (`npm run kit:logo-motion`) |
 | `colour/` | `one-agency_tokens_web.css`, `one-agency_tokens_web.json` |
-| `fonts/` | Unbounded and Geist as TTF + WOFF2, with OFL licence texts |
+| `fonts/` | Geist as TTF + WOFF2, with its OFL licence text |
 | `elements/` | signature devices, patterns (including Frames in orbit) and illustrations (SVG + PNG, on dark and on light), laurel, CTA buttons, proof bar, award badge (SVG + PNG); `mobius/` the Möbius loop stills (JPG and PNG); `icons/` |
 | `motion/` | `one-motion.js` (global `OneMotion`), `one-motion.mjs`; `ads/` HTML5 sources; `exports/` MP4, GIF, PNG, HTML5 ZIP |
 | `copy/` | the copy bank, Markdown and JSON |
@@ -165,7 +165,7 @@ glass versus flat, do and don't, the references themselves and the Magnific file
 
 The view opens on the **glass studio** (`src/components/glass/studio/`), which turns a shape into a thin slab of frosted
 glass in WebGL2 and exports it as a PNG (1080 or 2160 px, on the ground or transparent). Shapes: the ONE mark, the
-Phosphor ad icons in the fill weight, up to four Unbounded letters, or an uploaded or pasted SVG or transparent PNG.
+Phosphor ad icons in the fill weight, up to four Geist letters, or an uploaded or pasted SVG or transparent PNG.
 Materials (Clear, Mint, Violet, Signature) and grounds (Navy, Violet, Mist) are brand tokens only, in
 `src/kit/glass3d/presets.ts`. The renderer (`src/kit/glass3d/`) builds a signed distance field from the shape
 (`field.ts`), raymarches it as an extruded slab with frost (`shader.ts`; thickness, edge, refraction and spectrum are fixed at
@@ -202,5 +202,5 @@ For HTML5 ads, `one-motion.js` runs the same moves as pure functions of time, so
 The logo animation is one call: `OneMotion.prepareLogo(svg, colours)` on an inline kit logo SVG, then
 `OneMotion.logoReveal(parts, t, t0, speed)` inside the player (2.5 s at speed 1; the ads open with it at 1.3).
 
-Accent words get the class `acc`; style it with the `.accent-word` recipe from `src/index.css` (Unbounded 600 and the
+Accent words get the class `acc`; style it with the `.accent-word` recipe from `src/index.css` (Geist 700 and the
 signature gradient).

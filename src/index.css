@@ -7,7 +7,7 @@
  * Kit site theme. Brand colours are the moodboard tokens (src/styles/tokens.css, generated from
  * design/source/rebrand/brand-tokens.json). The hub's own surfaces and text map to the --ui-* theme layer
  * (src/styles/theme.css): navy in dark, white with Mist and Sky in light. Type, radii and motion follow concept 01
- * "Nova": Unbounded for display, Geist for everything else, pill buttons and 24 px cards.
+ * "Nova": Geist for display (700, tracked in) and everything else, pill buttons and 24 px cards.
  */
 @theme inline {
   --color-ground: var(--ui-ground);
@@ -60,8 +60,8 @@
 /* Faces, type steps and radii. */
 @theme {
   --font-sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  /* Unbounded: headlines, stat numerals and accent words, at 600 with -0.02em tracking (concept 01 "Nova"). */
-  --font-display: "Unbounded", "Geist", ui-sans-serif, system-ui, sans-serif;
+  /* Display: Geist 700 for headlines, stat numerals and accent words, tracked in (see the display tracking rule below). */
+  --font-display: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   /*
    * No monospace anywhere in the hub: token names, hex values, file names and commands set in Sora (font-code). The
    * mono utility is removed and <code>, <kbd>, <pre> and <samp> default to Sora too.
@@ -73,19 +73,22 @@
   --text-step-0: clamp(1.0625rem, 1.03rem + 0.14vw, 1.125rem);
   --text-step-1: clamp(1.125rem, 1.07rem + 0.22vw, 1.25rem);
   --text-step-2: clamp(1.5rem, 1.3rem + 0.9vw, 1.875rem);
-  /* Display steps: Unbounded is wide, so these run at 0.8 of a narrow face's size (Nova's display scale). */
-  --text-step-3: clamp(1.7rem, 1.36rem + 1.4vw, 2.4rem);
-  --text-step-4: clamp(1.8rem, 1.28rem + 2.16vw, 3.04rem);
+  /*
+   * Display steps, sized for Geist 700. No step carries its own letter-spacing: tracking belongs to the display classes
+   * (.display, .accent-word, .stat-num), so body text set at these sizes stays untracked.
+   */
+  --text-step-3: clamp(2.125rem, 1.7rem + 1.75vw, 3rem);
+  --text-step-4: clamp(2.25rem, 1.6rem + 2.7vw, 3.75rem);
   --text-step-small: 0.8125rem;
   /* Kit step below small: the sidebar group separators (tracked caps, so 11px stays legible). */
   --text-step-micro: 0.6875rem;
   --leading-display: 1.08;
-  --tracking-display: -0.02em;
+  --tracking-display: -0.03em;
   --tracking-eyebrow: 0.14em;
   --tracking-caps: 0.16em;
   --tracking-label: 0.28em;
   --tracking-tag: 0.32em;
-  --text-step-num: clamp(1.75rem, 1.656rem + 0.4vw, 2rem);
+  --text-step-num: clamp(2rem, 1.9rem + 0.45vw, 2.25rem);
   /* Nova radii: 24 px cards, 40 px large panels; small tiles inside a card step down to 12 px (derived). Buttons are pills. */
   --radius-site: 24px;
   --radius-site-sm: 12px;
@@ -142,19 +145,28 @@
 }
 
 @layer components {
-  /* Display type: Unbounded 600, tracked in (Nova). Headlines and large figures. */
+  /*
+   * Display tracking, shared by .display, .accent-word and .stat-num: --tracking-display (-0.03em) up to 36px, then
+   * tighter as the type grows (big type reads looser), reaching -0.04em at 60px (--step-4 at its widest) and holding
+   * there. 1em is the element's own size, so the rule follows any size utility, responsive variant or inherited size,
+   * and an accent word always tracks like the headline around it. A tracking-* utility still overrides it.
+   */
+  .display,
+  .accent-word,
+  .stat-num {
+    letter-spacing: clamp(-0.04em, calc(var(--tracking-display) - (1em - 2.25rem) * 0.025), var(--tracking-display));
+  }
+  /* Display type: Geist 700, tracked in. Headlines and large figures. */
   .display {
     font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: var(--tracking-display);
+    font-weight: 700;
     line-height: var(--leading-display);
   }
-  /* The accent word: Unbounded in the solid accent (Mint on navy, Ultra Violet on light). Text never takes a gradient. */
+  /* The accent word: Geist 700 in the solid accent (Mint on navy, Ultra Violet on light). Text never takes a gradient. */
   .accent-word {
     font-family: var(--font-display);
     font-style: normal;
-    font-weight: 600;
-    letter-spacing: var(--tracking-display);
+    font-weight: 700;
     color: var(--ui-accent);
   }
   .container-site {
@@ -171,11 +183,10 @@
     text-transform: uppercase;
     color: var(--ui-accent);
   }
-  /* Stat figures: Unbounded 600 in the solid accent, like the accent words. */
+  /* Stat figures: Geist 700 in the solid accent, like the accent words. */
   .stat-num {
     font-family: var(--font-display);
-    font-weight: 600;
-    letter-spacing: var(--tracking-display);
+    font-weight: 700;
     line-height: 1.24;
     font-variant-numeric: tabular-nums;
     color: var(--ui-accent);

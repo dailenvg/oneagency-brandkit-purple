@@ -254,7 +254,7 @@ export class GlassRenderer {
     if (lines.length) {
       let size = Math.min((h * 0.8) / (lines.length * 0.95), h * 0.28)
       const setFont = () => {
-        ctx.font = `600 ${size}px ${family}`
+        ctx.font = `700 ${size}px ${family}`
         try {
           ctx.letterSpacing = `${-0.03 * size}px`
         } catch {

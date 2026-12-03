@@ -61,7 +61,7 @@ export function ConversionStages({ tone, idPrefix, label, className }: GraphicPr
             ) : (
               <circle cx={x} cy={Y} r={R} fill={c.line} fillOpacity={c.alpha.hairline * 0.6} stroke={c.line} strokeOpacity={c.alpha.structure + 0.1 * i} strokeWidth={STROKE.line} />
             )}
-            <text x={x} y={Y} textAnchor="middle" dominantBaseline="central" fontFamily="Unbounded" fontWeight="600" fontSize="14" fill={last ? c.onFocal : c.line} fillOpacity={last ? 1 : 0.8}>
+            <text x={x} y={Y} textAnchor="middle" dominantBaseline="central" fontFamily="Geist" fontWeight="700" fontSize="16" fill={last ? c.onFocal : c.line} fillOpacity={last ? 1 : 0.8}>
               {String(i + 1).padStart(2, '0')}
             </text>
             <text x={x} y={Y + 64} textAnchor="middle" fontFamily="Geist" fontWeight={last ? 600 : 500} fontSize="17" fill={last ? c.line : c.text}>

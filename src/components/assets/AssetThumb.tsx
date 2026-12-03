@@ -2,8 +2,7 @@ import { File, FileCode, FileText, FileZip, FilmSlate, TextAa } from '@phosphor-
 import type { AssetEntry } from '../../lib/assets'
 import { SmartImage } from '../ui/SmartImage'
 
-const FONT = /font_(geist|unbounded)-(\d+)/
-const FONT_CLASS = { geist: 'font-sans', unbounded: 'font-display' } as const
+const FONT = /font_geist-(\d+)/
 
 /**
  * Files drawn for light grounds preview on paper: the logo's on-light and Navy versions and the app tiles (never its
@@ -36,10 +35,10 @@ export function AssetThumb({ asset }: { asset: AssetEntry }) {
   }
   const font = asset.name.match(FONT)
   if (font) {
-    const [, family, weight] = font
+    const [, weight] = font
     return (
       <div className={frame} aria-hidden>
-        <span className={`text-step-2 ${FONT_CLASS[family as keyof typeof FONT_CLASS]} ${family === 'unbounded' ? 'tracking-display' : ''}`} style={{ fontWeight: Number(weight) }}>
+        <span className={`text-step-2 font-sans ${weight === '700' ? 'tracking-display' : ''}`} style={{ fontWeight: Number(weight) }}>
           Aa
         </span>
       </div>

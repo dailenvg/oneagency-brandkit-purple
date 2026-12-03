@@ -62,7 +62,7 @@ export function AnsweringLeads({ tone, idPrefix, label, className }: GraphicProp
         <GlassPanel c={c} url={url} x={TIMER.cx - TIMER.r} y={TIMER.cy - TIMER.r} width={TIMER.r * 2} height={TIMER.r * 2} r={TIMER.r} />
         <circle cx={TIMER.cx} cy={TIMER.cy} r="46" stroke={c.line} strokeOpacity={c.alpha.grid} strokeWidth={STROKE.focal} />
         <path d={arcPath(TIMER.cx, TIMER.cy, 46, RING_FROM, RING_TO)} stroke={url('ring')} strokeWidth={STROKE.focal * 1.5} strokeLinecap="round" />
-        <text x={TIMER.cx} y={TIMER.cy + 1} textAnchor="middle" dominantBaseline="central" fontFamily="Unbounded" fontWeight="600" fontSize="22" fill={c.line}>
+        <text x={TIMER.cx} y={TIMER.cy + 1} textAnchor="middle" dominantBaseline="central" fontFamily="Geist" fontWeight="700" fontSize="25" letterSpacing="-0.5" fill={c.line}>
           5:00
         </text>
       </g>

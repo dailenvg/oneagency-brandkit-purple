@@ -1,6 +1,6 @@
 /*
- * The two brand faces, plus Sora for the hub itself, self-hosted as Latin subsets (scripts/fetch-fonts.py).
- * Unbounded 600: headlines, stat numerals and accent words (--font-display). Geist: body, buttons and labels.
+ * The brand face, Geist, plus Sora for the hub itself, self-hosted as Latin subsets (scripts/fetch-fonts.py).
+ * Geist 700: headlines, stat numerals and accent words (--font-display). Geist 400 to 600: body, buttons and labels.
  * Sora: token names, values, file names and commands (--font-code). The hub uses no monospace.
  */
 @font-face {
@@ -31,14 +31,6 @@
   font-family: "Geist";
   src: url("../assets/fonts/geist-700.woff2") format("woff2");
   font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Unbounded";
-  src: url("../assets/fonts/unbounded-600.woff2") format("woff2");
-  font-weight: 600;
   font-style: normal;
   font-display: swap;
 }

@@ -25,7 +25,7 @@ type ExportSize = (typeof EXPORT_SIZES)[number]['id']
 const MAX_UPLOAD = 4 * 1024 * 1024
 
 /**
- * Glass icon studio: any brand shape (the ONE mark, the Phosphor ad icons, Unbounded letters, or an uploaded SVG or
+ * Glass icon studio: any brand shape (the ONE mark, the Phosphor ad icons, Geist letters, or an uploaded SVG or
  * transparent PNG) raymarched as thick refractive glass over a brand ground, in the brand materials, exported as PNG.
  */
 export function GlassStudio() {
@@ -99,7 +99,7 @@ export function GlassStudio() {
 
   useEffect(() => {
     const run = { live: true }
-    const load = document.fonts?.load ? document.fonts.load(`600 100px ${DISPLAY_FAMILY}`) : Promise.resolve([])
+    const load = document.fonts?.load ? document.fonts.load(`700 100px ${DISPLAY_FAMILY}`) : Promise.resolve([])
     load.catch(() => []).then(() => run.live && setFontsReady(true))
     return () => {
       run.live = false

@@ -50,7 +50,7 @@ Folders
               favicons, social images; animation/: the logo animation (MP4, GIF, PNG end frames, transparent MOV
               ProRes 4444 and WebM for editors, and its HTML source)
   colour/     the brand colour tokens as CSS and JSON
-  fonts/      Unbounded (display) and Geist (body), TTF and WOFF2, with their licences
+  fonts/      Geist, the single brand face (display at 700, body at 400 to 600 with 700 for emphasis), TTF and WOFF2, with its licence
   elements/   signature devices, patterns and illustrations (on dark and on light), the Möbius loop stills
               (elements/mobius/, not in the full kit), laurel, CTA buttons, proof bar, award badge, icons
   illustrations/, textures/  glass illustrations (AI-generated in Magnific) and textures (made in code)
@@ -64,7 +64,7 @@ Folders
   copy/       the copy bank (Markdown and JSON)
 
 Licences
-  Unbounded and Geist are under the SIL Open Font License 1.1 (see fonts/*_ofl.txt).
+  Geist is under the SIL Open Font License 1.1 (see fonts/one-agency_font_geist_ofl.txt).
   Logos and all other brand assets belong to ONE Agency, LLC. Use them only for ONE Agency work.
   The 2026 ARDY Award belongs to ConversionIQ.ai; say so wherever it appears.
   The Möbius loop is ConversionIQ's key visual, recoloured to Mint for ONE Agency (vendor/ciq/RECOLOUR.md): the

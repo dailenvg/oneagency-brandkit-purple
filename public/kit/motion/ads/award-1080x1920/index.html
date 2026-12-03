@@ -10,7 +10,6 @@
 @font-face{font-family:"Geist";font-weight:500;src:url(fonts/geist-500.woff2) format("woff2")}
 @font-face{font-family:"Geist";font-weight:600;src:url(fonts/geist-600.woff2) format("woff2")}
 @font-face{font-family:"Geist";font-weight:700;src:url(fonts/geist-700.woff2) format("woff2")}
-@font-face{font-family:"Unbounded";font-weight:600;src:url(fonts/unbounded-600.woff2) format("woff2")}
 :root{--navy:#020257;--mint:#00fab3;--violet:#6203d0;--violet-light:#a08cec;--text:#ffffff;--text-2:#c2cbde;--on-accent:#020257;--edge:#223a7a;--surface:#020257}
 *{box-sizing:border-box;margin:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
@@ -30,7 +29,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 
 .eyebrow{font-family:Geist;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;color:var(--mint)}
 .tag{display:inline-block;padding:12px 22px 10px;border:2px solid color-mix(in srgb,var(--mint) 70%,transparent);border-radius:999px;font-family:Geist;font-weight:600;font-size:30px;line-height:1.2;letter-spacing:0.14em;text-transform:uppercase;color:var(--mint)}
-.headline{font-family:Unbounded;font-weight:600;font-size:76px;line-height:1.08;letter-spacing:-0.02em;text-wrap:balance}
+.headline{font-family:Geist;font-weight:700;font-size:84px;line-height:1.08;letter-spacing:-0.035em;text-wrap:balance}
 .acc{color:var(--mint)}
 .sub{font-family:Geist;font-weight:500;font-size:52px;line-height:1.14;letter-spacing:-0.015em;color:var(--text-2);text-wrap:balance}
 .body{font-family:Geist;font-weight:400;font-size:38px;line-height:1.35;letter-spacing:0em;color:var(--text-2);text-wrap:balance}
@@ -41,7 +40,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
 .stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:47.599999999999994px 68px;list-style:none;padding:0}
 .stat{position:relative;display:flex;flex-direction:column;gap:6px;padding-left:24px;opacity:0}
 .stat::before{content:"";position:absolute;left:0;top:6%;bottom:6%;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--mint),var(--violet-light))}
-.num{font-family:Unbounded;font-weight:600;font-size:70px;line-height:1.1;letter-spacing:-0.02em;color:var(--mint);font-variant-numeric:tabular-nums;white-space:nowrap}
+.num{font-family:Geist;font-weight:700;font-size:72px;line-height:1.1;letter-spacing:-0.03em;color:var(--mint);font-variant-numeric:tabular-nums;white-space:nowrap}
 .label{font-family:Geist;font-weight:500;font-size:30px;line-height:1.25;letter-spacing:0em}
 .scan{position:absolute;left:-6%;width:112%;height:5px;border-radius:9px;background:linear-gradient(90deg,transparent,var(--mint) 20%,#fff 50%,var(--mint) 80%,transparent);box-shadow:0 0 28px 6px color-mix(in srgb,var(--mint) 55%,transparent);opacity:0}
 .scan::before{content:"";position:absolute;left:8%;right:8%;bottom:100%;height:140px;background:linear-gradient(0deg,color-mix(in srgb,var(--mint) 22%,transparent),transparent)}

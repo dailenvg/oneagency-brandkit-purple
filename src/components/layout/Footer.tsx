@@ -41,8 +41,7 @@ function SourceNotes() {
       <div>
         <h2 className="mb-3 font-semibold text-text">Fonts</h2>
         <p>
-          <ExternalLink href={FONT_PAGES.unbounded}>Unbounded</ExternalLink> for display and numerals, <ExternalLink href={FONT_PAGES.geist}>Geist</ExternalLink> for body, both
-          SIL Open Font License 1.1.
+          <ExternalLink href={FONT_PAGES.geist}>Geist</ExternalLink> for display, numerals and body, under the SIL Open Font License 1.1.
         </p>
       </div>
       <div>

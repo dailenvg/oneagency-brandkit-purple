@@ -106,7 +106,7 @@ export class ShapeCanvas {
   }
 
   /** Up to four characters in the display face. */
-  drawGlyph(text: string, family: string, weight = 600) {
+  drawGlyph(text: string, family: string, weight = 700) {
     this.clear()
     let size = 700
     this.ctx.font = `${weight} ${size}px ${family}`

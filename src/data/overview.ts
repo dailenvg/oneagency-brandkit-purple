@@ -5,7 +5,7 @@ import { BRAND_PHOTOS, type BrandPhoto } from './imagery-photos'
 export const VIEW_SUMMARIES: Record<Exclude<ViewId, 'overview'>, string> = {
   logo: 'The ONE mark in every lockup and colour, with clear space, sizes and misuse.',
   colour: 'Seven brand colours with their photos, the derived tokens and ramps, the contrast matrix and accent rules.',
-  type: 'Unbounded and Geist, the type scale, ad text styles and the highlight band.',
+  type: 'Geist, the single brand face, with the type scale, ad text styles and the highlight band.',
   elements: 'Signature devices, patterns, illustrations, CTAs, proof bar, award badge and icons.',
   glass: 'Frosted glass with a Mint rim light: components, rules and the reference ads.',
   motion: "The film's moves, live, with exact values and the HTML5 ad runtime.",
@@ -39,7 +39,7 @@ export const VIEW_PHOTOS = Object.fromEntries(
 export const WHATS_NEW: { text: string; view: ViewId }[] = [
   { text: 'A new logo from the moodboard: the lockups, the ONE wordmark, the O mark and three app tiles.', view: 'logo' },
   { text: 'A new palette: Navy, Ultra Violet, Mint, Sky and Mist, plus Plum Night and Lavender from Nova, each paired with a photo.', view: 'colour' },
-  { text: 'Unbounded for display and numerals, Geist for body. Lato and Metal are retired.', view: 'type' },
+  { text: 'One face, Geist: Bold 700 for display and numerals, 400 to 600 for body. Lato and Metal are retired.', view: 'type' },
   { text: 'From concept 01 Nova: the Frames in orbit pattern and the photo set.', view: 'elements' },
   { text: 'The Möbius loop, recoloured to Mint, live on Overview and as stills.', view: 'elements' },
   { text: 'No glow, halo or backlight anywhere. The Halo and Glow field elements are retired.', view: 'glass' },
