@@ -2,8 +2,8 @@
  * The hub's own link preview (og:image): what ClickUp, Slack and the rest show when the deploy URL is shared.
  * Not a kit download (the logo's plain og-image in public/kit/logos/social is), so it lives in public/og and is never zipped.
  *
- * Composed from kit assets: the energy Möbius on navy, the horizontal logo on navy, an Unbounded headline with its
- * accent word in solid Mint, Geist for the lede and version line. Run: npm run kit:og
+ * Composed from kit assets: the energy Möbius on navy, the horizontal logo on navy, a Geist 700 headline with its
+ * accent word in solid Mint, Geist 500 for the lede and version line. Run: npm run kit:og
  */
 import { mkdirSync, readFileSync, statSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
@@ -30,7 +30,7 @@ const LOGO = dataUri('public/kit/logos/horizontal/one-agency_logo_horizontal-on-
 const html = /* html */ `<!doctype html>
 <html><head><meta charset="utf-8" /><style>
 ${font('Geist', 'geist-500.woff2', 500)}
-${font('Unbounded', 'unbounded-600.woff2', 600)}
+${font('Geist', 'geist-700.woff2', 700)}
 * { margin: 0; box-sizing: border-box; }
 html, body { width: ${W}px; height: ${H}px; background: ${C.navy}; overflow: hidden; }
 body { position: relative; font-family: "Geist", sans-serif; color: #fff; -webkit-font-smoothing: antialiased; }
@@ -42,7 +42,7 @@ body { position: relative; font-family: "Geist", sans-serif; color: #fff; -webki
     linear-gradient(0deg, color-mix(in srgb, ${C.navy} 55%, transparent), transparent 26%); }
 .content { position: absolute; inset: 0; padding: 72px 80px; display: flex; flex-direction: column; justify-content: space-between; }
 .logo { height: 40px; width: auto; display: block; align-self: flex-start; }
-h1 { font-family: "Unbounded", sans-serif; font-weight: 600; font-size: 104px; line-height: 1; letter-spacing: -.02em; }
+h1 { font-weight: 700; font-size: 124px; line-height: 1; letter-spacing: -.04em; }
 .accent { color: ${C.mint}; }
 .bar { width: 128px; height: 6px; border-radius: 3px; margin: 30px 0 26px; background: linear-gradient(90deg, ${C.mint} 0%, ${C.violet} 100%); }
 .lede { font-weight: 500; font-size: 30px; line-height: 1.35; color: ${C.text2}; max-width: 560px; }

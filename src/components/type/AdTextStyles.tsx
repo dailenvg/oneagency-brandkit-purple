@@ -1,7 +1,5 @@
 import { AD_TEXT_STYLES, type AdTextStyle } from '../../data/ad-styles'
 
-const FACE_CLASS = { Geist: 'font-sans', Unbounded: 'font-display' } as const
-
 /** Sample in the style, at banner size so the row stays compact. */
 function Sample({ s }: { s: AdTextStyle }) {
   // Accent words and stats take the theme accent (Mint on navy, Ultra Violet on light), so the sample reads in both themes.
@@ -10,7 +8,7 @@ function Sample({ s }: { s: AdTextStyle }) {
   const text = { eyebrow: 'Free AI Growth Audit', headline: 'Best AI Product', accent: 'holes', subhead: 'Yours to keep.', body: 'Results in 5 minutes.', stat: '10M+', statLabel: 'Qualified leads generated', cta: 'Run My Free Audit', legal: 'Figures as published on oneagency.com, November 2026.' }[s.id]
   return (
     <span
-      className={`${FACE_CLASS[s.face]} ${filled ? (s.id === 'stat' ? 'stat-num' : 'accent-word') : ''} ${cta ? 'inline-block rounded-full bg-mint px-3 py-1.5' : ''} ${s.uppercase ? 'uppercase' : ''}`}
+      className={`font-sans ${filled ? (s.id === 'stat' ? 'stat-num' : 'accent-word') : ''} ${cta ? 'inline-block rounded-full bg-mint px-3 py-1.5' : ''} ${s.uppercase ? 'uppercase' : ''}`}
       style={{
         fontWeight: s.weight,
         fontSize: s.banner * 1.5,

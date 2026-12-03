@@ -27,7 +27,7 @@ export interface CreativeAdConcept {
   sourceUrl: string
   eyebrow: string | null
   headline: string
-  /** Word index in `headline` set as the accent word (Unbounded, solid accent colour). */
+  /** Word index in `headline` set as the accent word (Geist 700, solid accent colour). */
   accent: number
   /** The headline is a client quote: set in quote marks, with `attribution` under it. */
   quote: boolean

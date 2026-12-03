@@ -67,4 +67,4 @@ export const SHAPES: StudioShape[] = [
   phosphor('users', 'Users', Users),
 ]
 
-export const DISPLAY_FAMILY = '"Unbounded", "Geist", ui-sans-serif, system-ui, sans-serif'
+export const DISPLAY_FAMILY = '"Geist", ui-sans-serif, system-ui, sans-serif'

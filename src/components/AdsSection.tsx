@@ -54,7 +54,7 @@ export function AdsSection() {
 
         <div>
           <SubHeading title="Reference ads" badge={<Badge>{GLASS_REFERENCES.length}</Badge>}>
-            Visual style references for new ads, in the kit palette: frosted glass art, Mint rim light and a solid accent word in Unbounded.
+            Visual style references for new ads, in the kit palette: frosted glass art, Mint rim light and a solid accent word.
           </SubHeading>
           <ReferenceGallery />
         </div>

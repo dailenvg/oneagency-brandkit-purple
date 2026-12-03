@@ -6,7 +6,7 @@ interface GradientTextProps {
 }
 
 /**
- * Accent word: Unbounded 600 in the solid theme accent (Mint on navy, Ultra Violet on light). The name is historical: text
+ * Accent word: Geist 700 in the solid theme accent (Mint on navy, Ultra Violet on light). The name is historical: text
  * never takes a gradient.
  * Static on purpose; animate it by placing it inside WordRise (`accent` prop) or Pop.
  */

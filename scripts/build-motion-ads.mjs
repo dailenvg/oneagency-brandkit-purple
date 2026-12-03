@@ -41,7 +41,6 @@ const SHARED = {
   'fonts/geist-500.woff2': 'src/assets/fonts/geist-500.woff2',
   'fonts/geist-600.woff2': 'src/assets/fonts/geist-600.woff2',
   'fonts/geist-700.woff2': 'src/assets/fonts/geist-700.woff2',
-  'fonts/unbounded-600.woff2': 'src/assets/fonts/unbounded-600.woff2',
 }
 const LAUREL = 'public/kit/elements/one-agency_element_laurel.svg'
 const LOGO = readFileSync(resolve(PUBLIC, 'kit/logos/horizontal/one-agency_logo_horizontal-on-navy.svg'), 'utf8')
@@ -74,15 +73,15 @@ const LAYOUT = {
       { name: 'review-star', cx: 0.13, cy: 0.83, w: 0.25 },
       { name: 'cro-window', cx: 0.76, cy: 0.8, w: 0.4 },
     ],
-    square: { top: { x: 72, y: 176, w: 520, size: 64 }, foot: { x: 72, bottom: 72, w: 900 }, art: { x: 590, y: 170, w: 450, h: 640 } },
+    square: { top: { x: 72, y: 176, w: 520, size: 72 }, foot: { x: 72, bottom: 72, w: 900 }, art: { x: 590, y: 170, w: 450, h: 640 } },
     story: { top: { x: 80, y: 330, w: 900 }, foot: { x: 80, bottom: 340, w: 900 }, art: { x: 150, y: 850, w: 780, h: 500 } },
     banner: { top: { x: 14, y: 38, w: 156 }, foot: { x: 14, bottom: 10, w: 170 }, art: { x: 170, y: 40, w: 122, h: 140 } },
   },
   proof: {
     items: [{ name: 'growth-stairs', cx: 0.5, cy: 0.5, w: 1, tip: true }],
-    square: { top: { x: 72, y: 176, w: 560, size: 68 }, stats: { x: 72, y: 512, w: 936 }, foot: { x: 72, bottom: 72, w: 936 }, art: { x: 660, y: 126, w: 360, h: 360 } },
-    story: { top: { x: 80, y: 330, w: 920 }, stats: { x: 80, y: 1100, w: 920 }, foot: { x: 80, bottom: 340, w: 920 }, art: { x: 230, y: 560, w: 620, h: 500 } },
-    banner: { top: { x: 14, y: 38, w: 164 }, stats: { x: 14, y: 106, w: 176 }, foot: { x: 14, bottom: 8, w: 272 }, art: { x: 192, y: 52, w: 98, h: 98 } },
+    square: { top: { x: 72, y: 176, w: 560, size: 76 }, stats: { x: 72, y: 512, w: 936 }, foot: { x: 72, bottom: 72, w: 936 }, art: { x: 660, y: 126, w: 360, h: 360 } },
+    story: { top: { x: 80, y: 330, w: 920 }, stats: { x: 80, y: 1084, w: 920 }, foot: { x: 80, bottom: 340, w: 920 }, art: { x: 230, y: 560, w: 620, h: 500 } },
+    banner: { top: { x: 14, y: 38, w: 164 }, stats: { x: 14, y: 96, w: 176 }, foot: { x: 14, bottom: 8, w: 272 }, art: { x: 192, y: 52, w: 98, h: 98 } },
   },
   award: {
     items: [{ name: 'review-star', cx: 0.5, cy: 0.47, w: 0.5, star: true }],

@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Fetch the two brand typefaces (and Sora, the hub's own UI face) and write the font files.
+"""Fetch the brand typeface, Geist (and Sora, the hub's own UI face), and write the font files.
 
 Sources (all SIL Open Font License 1.1):
-  Geist 400/500/600/700      body: official release zip, github.com/vercel/geist-font
-  Unbounded 500/600/700      display: github.com/google/fonts (ofl/unbounded), static instances of the variable font
+  Geist 400/500/600/700      display (700) and body: official release zip, github.com/vercel/geist-font
   Sora 100-800 variable      github.com/google/fonts (ofl/sora), site only
 
 Writes:
@@ -27,7 +26,6 @@ from pathlib import Path
 
 from fontTools import subset
 from fontTools.ttLib import TTFont
-from fontTools.varLib import instancer
 
 ROOT = Path(__file__).resolve().parent.parent
 KIT_DIR = ROOT / "public" / "kit" / "fonts"
@@ -38,10 +36,6 @@ GEIST_ZIP = f"https://github.com/vercel/geist-font/releases/download/{GEIST_VERS
 GOOGLE_FONTS = "https://raw.githubusercontent.com/google/fonts/main/ofl"
 
 GEIST_WEIGHTS = {400: "Regular", 500: "Medium", 600: "SemiBold", 700: "Bold"}
-
-# Unbounded weights in the kit download; the hub serves only the display weight (600) as a Latin subset.
-UNBOUNDED_WEIGHTS = (500, 600, 700)
-UNBOUNDED_SITE_WEIGHT = 600
 
 # Google Fonts' "latin" unicode-range: what the live site's Google Fonts request serves to English pages.
 LATIN = (
@@ -56,8 +50,8 @@ def fetch(url: str) -> bytes:
         return response.read()
 
 
-def write_pair(ttf: bytes, family: str, weight: int, scratch: Path, site: bool = True) -> list[Path]:
-    """Kit download (TTF + full WOFF2) and, unless site is False, the Latin WOFF2 subset the site serves."""
+def write_pair(ttf: bytes, family: str, weight: int, scratch: Path) -> list[Path]:
+    """Kit download (TTF + full WOFF2) and the Latin WOFF2 subset the site serves."""
     stem = f"one-agency_font_{family}-{weight}"
     written = [KIT_DIR / f"{stem}.ttf", KIT_DIR / f"{stem}.woff2"]
     written[0].write_bytes(ttf)
@@ -66,17 +60,16 @@ def write_pair(ttf: bytes, family: str, weight: int, scratch: Path, site: bool =
     font.flavor = "woff2"
     font.save(written[1])
 
-    if site:
-        source = scratch / f"{family}-{weight}.ttf"
-        source.write_bytes(ttf)
-        written.append(SITE_DIR / f"{family}-{weight}.woff2")
-        subset.main([
-            str(source),
-            f"--unicodes={LATIN}",
-            "--layout-features=*",
-            "--flavor=woff2",
-            f"--output-file={written[-1]}",
-        ])
+    source = scratch / f"{family}-{weight}.ttf"
+    source.write_bytes(ttf)
+    written.append(SITE_DIR / f"{family}-{weight}.woff2")
+    subset.main([
+        str(source),
+        f"--unicodes={LATIN}",
+        "--layout-features=*",
+        "--flavor=woff2",
+        f"--output-file={written[-1]}",
+    ])
     return written
 
 
@@ -87,20 +80,6 @@ def geist(scratch: Path) -> list[Path]:
         written += write_pair(archive.read(f"geist-font/Geist/ttf/Geist-{style}.ttf"), "geist", weight, scratch)
     licence = KIT_DIR / "one-agency_font_geist_ofl.txt"
     licence.write_bytes(archive.read("geist-font/OFL.txt"))
-    return [*written, licence]
-
-
-def unbounded(scratch: Path) -> list[Path]:
-    """Unbounded ships as one variable font (wght 200 to 900): each kit weight is a static instance pinned from it."""
-    variable = TTFont(io.BytesIO(fetch(f"{GOOGLE_FONTS}/unbounded/Unbounded%5Bwght%5D.ttf")))
-    written = []
-    for weight in UNBOUNDED_WEIGHTS:
-        static = instancer.instantiateVariableFont(variable, {"wght": weight}, updateFontNames=True)
-        buffer = io.BytesIO()
-        static.save(buffer)
-        written += write_pair(buffer.getvalue(), "unbounded", weight, scratch, site=weight == UNBOUNDED_SITE_WEIGHT)
-    licence = KIT_DIR / "one-agency_font_unbounded_ofl.txt"
-    licence.write_bytes(fetch(f"{GOOGLE_FONTS}/unbounded/OFL.txt"))
     return [*written, licence]
 
 
@@ -134,7 +113,7 @@ def main() -> None:
         folder.mkdir(parents=True, exist_ok=True)
     scratch = Path(tempfile.mkdtemp(prefix="oa-fonts-"))
     try:
-        written = [*geist(scratch), *unbounded(scratch), sora(scratch)]
+        written = [*geist(scratch), sora(scratch)]
         remove_stale(written)
     finally:
         shutil.rmtree(scratch, ignore_errors=True)

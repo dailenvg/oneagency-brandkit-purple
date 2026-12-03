@@ -45,8 +45,7 @@ export const zipUrl = (group: AssetGroupId) => `/kit/zips/one-agency_kit_${group
 
 export const FULL_KIT_URL = '/kit/zips/one-agency_kit_full.zip'
 
-/** Google Fonts pages for the two brand faces (both SIL Open Font License 1.1). */
+/** Google Fonts page for the brand face (SIL Open Font License 1.1). */
 export const FONT_PAGES = {
-  unbounded: 'https://fonts.google.com/specimen/Unbounded',
   geist: 'https://fonts.google.com/specimen/Geist',
 } as const

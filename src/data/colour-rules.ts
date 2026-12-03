@@ -28,5 +28,5 @@ export const ACCENT_RULES: AccentRule[] = [
   { rule: 'Never Mint text on light grounds.', detail: '--mint on --paper is 1.37:1. On white, Mist and Sky, accent text is --violet (8.6:1 on white).' },
   { rule: 'No Ultra Violet text on navy.', detail: '--violet on --navy is 2.13:1. On navy, use --violet-light (6.49:1) or Mint.' },
   { rule: '--text-4 never carries meaning.', detail: 'It is decorative. Labels and legal lines use --text-2 or --text-3.' },
-  { rule: 'Stats wear Mint, labels stay white.', detail: 'Unbounded 600 numbers in --mint, --text labels, a --text-2 source line underneath.' },
+  { rule: 'Stats wear Mint, labels stay white.', detail: 'Geist 700 numbers in --mint, --text labels, a --text-2 source line underneath.' },
 ]

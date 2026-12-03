@@ -1,10 +1,10 @@
 /**
  * Ad text styles. PROPOSED: scaled from the film's 1080-wide type (base.css: headline 104px, sub 62px, button 46px),
- * with display set in Unbounded at 0.8 of the film size for its width; not yet signed off. The animated ads
+ * with display (headline, accent word, stat) set in Geist 700 and tracked in; not yet signed off. The animated ads
  * (scripts/build-motion-ads.mjs) and the Typography section both read this file. Import-free on purpose.
  */
 
-export type AdFace = 'Geist' | 'Unbounded'
+export type AdFace = 'Geist'
 
 export interface AdTextStyle {
   id: 'eyebrow' | 'headline' | 'accent' | 'subhead' | 'body' | 'stat' | 'statLabel' | 'cta' | 'legal'
@@ -41,12 +41,12 @@ export const AD_TEXT_STYLES: AdTextStyle[] = [
   {
     id: 'headline',
     label: 'Headline',
-    face: 'Unbounded',
-    weight: 600,
-    social: 76,
-    banner: 18,
+    face: 'Geist',
+    weight: 700,
+    social: 84,
+    banner: 20,
     lineHeight: 1.08,
-    tracking: -0.02,
+    tracking: -0.035,
     uppercase: false,
     colour: '--text',
     note: 'Two short lines. One accent word per headline.',
@@ -54,12 +54,12 @@ export const AD_TEXT_STYLES: AdTextStyle[] = [
   {
     id: 'accent',
     label: 'Accent word',
-    face: 'Unbounded',
-    weight: 600,
-    social: 76,
-    banner: 18,
+    face: 'Geist',
+    weight: 700,
+    social: 84,
+    banner: 20,
     lineHeight: 1.08,
-    tracking: -0.02,
+    tracking: -0.035,
     uppercase: false,
     colour: '--mint',
     note: 'The headline size and face, in solid Mint on navy (Ultra Violet on light grounds). Never a gradient.',
@@ -93,15 +93,15 @@ export const AD_TEXT_STYLES: AdTextStyle[] = [
   {
     id: 'stat',
     label: 'Stat number',
-    face: 'Unbounded',
-    weight: 600,
-    social: 70,
+    face: 'Geist',
+    weight: 700,
+    social: 72,
     banner: 16,
     lineHeight: 1.1,
-    tracking: -0.02,
+    tracking: -0.03,
     uppercase: false,
     colour: '--mint',
-    note: 'Unbounded 600 in solid Mint on navy (Ultra Violet on light grounds). Always with a label and a source line.',
+    note: 'Geist 700 in solid Mint on navy (Ultra Violet on light grounds). Always with a label and a source line.',
   },
   {
     id: 'statLabel',

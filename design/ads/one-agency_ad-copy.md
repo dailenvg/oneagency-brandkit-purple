@@ -6,7 +6,7 @@ Every claim, figure and CTA is verbatim from oneagency.com (content pull of 2026
 
 **Source files:** sample ads in `src/data/ad-copy.ts`, creative ads in `src/data/ad-creative.ts`. If this file and those disagree, the data files win.
 
-**Accent word:** the one word in each headline set in Unbounded, in the solid accent colour.
+**Accent word:** the one word in each headline set in Geist 700, in the solid accent colour.
 
 ## Index
 
